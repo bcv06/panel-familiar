@@ -1,17 +1,6 @@
 {
- "actualizado": "2026-11-28T18:00:05+00:00",
+ "actualizado": "2026-11-29T18:34:13+00:00",
  "eventos": [
-  {
-   "titulo": "Festi Ranch - El Gran Carenazo",
-   "tipo": "musica",
-   "genero": "Rancheras",
-   "lugar": "Laguna Caren, Pudahuel",
-   "url": "https://www.puntoticket.com/festi-ranch",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-11-28"
-   ]
-  },
   {
    "titulo": "ChileTerror Fest II - 2026",
    "tipo": "musica",
@@ -20,7 +9,17 @@
    "url": "https://www.puntoticket.com/evento/chileterror-2-teatro-caupolican-nov-2026",
    "fuente": "Puntoticket",
    "fechas": [
-    "2026-11-28",
+    "2026-11-29"
+   ]
+  },
+  {
+   "titulo": "A Perfect Circle + Puscifer",
+   "tipo": "musica",
+   "genero": "Rock Alternativo",
+   "lugar": "Arena Hipódromo, Independencia",
+   "url": "https://www.puntoticket.com/aperfectcircle-puscifer",
+   "fuente": "Puntoticket",
+   "fechas": [
     "2026-11-29"
    ]
   },
@@ -30,29 +29,6 @@
    "genero": "Teatro",
    "lugar": "Teatro Zoco, Lo Barnechea",
    "url": "https://www.puntoticket.com/evento/comienzo-teatro-zoco-oct-nov-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-11-28",
-    "2026-11-29"
-   ]
-  },
-  {
-   "titulo": "Pedro Aznar: «Una noche entre amigos»",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-11-28T20:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/concierto-pedro-aznar-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "A Perfect Circle + Puscifer",
-   "tipo": "musica",
-   "genero": "Rock Alternativo",
-   "lugar": "Arena Hipódromo, Independencia",
-   "url": "https://www.puntoticket.com/aperfectcircle-puscifer",
    "fuente": "Puntoticket",
    "fechas": [
     "2026-11-29"
@@ -170,17 +146,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/concierto-queen-sinfonico-2026/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Javiera Mena",
-   "tipo": "musica",
-   "genero": "Electro Pop",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/javiera-mena-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-09"
-   ]
   },
   {
    "titulo": "Macha y El Bloque Depresivo",
