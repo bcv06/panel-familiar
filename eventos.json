@@ -1,61 +1,6 @@
 {
- "actualizado": "2026-11-29T18:34:13+00:00",
+ "actualizado": "2026-11-30T23:11:04+00:00",
  "eventos": [
-  {
-   "titulo": "ChileTerror Fest II - 2026",
-   "tipo": "musica",
-   "genero": "Festival",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/chileterror-2-teatro-caupolican-nov-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-11-29"
-   ]
-  },
-  {
-   "titulo": "A Perfect Circle + Puscifer",
-   "tipo": "musica",
-   "genero": "Rock Alternativo",
-   "lugar": "Arena Hipódromo, Independencia",
-   "url": "https://www.puntoticket.com/aperfectcircle-puscifer",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-11-29"
-   ]
-  },
-  {
-   "titulo": "Comienzo",
-   "tipo": "teatro",
-   "genero": "Teatro",
-   "lugar": "Teatro Zoco, Lo Barnechea",
-   "url": "https://www.puntoticket.com/evento/comienzo-teatro-zoco-oct-nov-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-11-29"
-   ]
-  },
-  {
-   "titulo": "Elektra de Richard Strauss | 2026",
-   "tipo": "opera",
-   "genero": "Ópera",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-11-29T17:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/elektra-de-richard-strauss-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Salomé de Richard Strauss | 2025",
-   "tipo": "opera",
-   "genero": "Ópera",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-11-29T17:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/salome-2025/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Illapu",
    "tipo": "musica",
@@ -221,6 +166,18 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Concierto: «El universo de John Williams»",
+   "tipo": "concierto",
+   "genero": "BlackFriday",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-13T17:00",
+    "2026-12-13T20:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/concierto-el-universo-de-john-williams/",
+   "fuente": "Teatro Municipal"
+  },
+  {
    "titulo": "Cascanueces",
    "tipo": "ballet",
    "genero": "Ballet y danza",
@@ -238,17 +195,6 @@
     "2026-12-30T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Concierto: «El universo de John Williams»",
-   "tipo": "concierto",
-   "genero": "BlackFriday",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-13T20:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/concierto-el-universo-de-john-williams/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -462,6 +408,17 @@
    ]
   },
   {
+   "titulo": "Respira Presenta Kuko y Johannes Schuster",
+   "tipo": "musica",
+   "genero": "Techno",
+   "lugar": "Espacio Riesco, Huechuraba",
+   "url": "https://www.puntoticket.com/evento/respirapresenta-kuko-y-johannes-schuster",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-01-29"
+   ]
+  },
+  {
    "titulo": "Molly Bloom - Festival Solo Zoco",
    "tipo": "teatro",
    "genero": "Teatro",
@@ -482,17 +439,6 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-01-30"
-   ]
-  },
-  {
-   "titulo": "Pitbull",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/pitbull-live-scl-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-11"
    ]
   },
   {
