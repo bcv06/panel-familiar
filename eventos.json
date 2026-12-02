@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T23:11:04+00:00",
+ "actualizado": "2026-12-02T07:37:49+00:00",
  "eventos": [
   {
    "titulo": "Illapu",
@@ -19,21 +19,10 @@
    "genero": "Conciertos y recitales",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-04T19:00"
+    "2026-12-04T19:30"
    ],
    "url": "https://municipal.cl/espectaculos/concierto-solidario-veronica-villarroel-2026/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Maná - Vivir sin aire Tour",
-   "tipo": "musica",
-   "genero": "Pop-Rock",
-   "lugar": "Estadio Monumental, Macul",
-   "url": "https://www.puntoticket.com/mana",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-05"
-   ]
   },
   {
    "titulo": "Cuarteto de Nos",
@@ -47,9 +36,20 @@
    ]
   },
   {
+   "titulo": "Maná - Vivir sin aire Tour",
+   "tipo": "musica",
+   "genero": "Pop-Rock",
+   "lugar": "Estadio Monumental, Macul",
+   "url": "https://www.puntoticket.com/mana",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-05"
+   ]
+  },
+  {
    "titulo": "C7: Réquiem de guerra | 2026",
    "tipo": "concierto",
-   "genero": "BlackFriday",
+   "genero": "Conciertos y recitales",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
     "2026-12-05T19:00",
@@ -84,7 +84,7 @@
   {
    "titulo": "Concierto «Queen sinfónico»",
    "tipo": "concierto",
-   "genero": "BlackFriday",
+   "genero": "Conciertos y recitales",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
     "2026-12-08T19:00"
@@ -146,7 +146,7 @@
   {
    "titulo": "Asmik Grigorian | 2026",
    "tipo": "concierto",
-   "genero": "BlackFriday",
+   "genero": "Grandes estrellas",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
     "2026-12-12T19:00"
@@ -168,7 +168,7 @@
   {
    "titulo": "Concierto: «El universo de John Williams»",
    "tipo": "concierto",
-   "genero": "BlackFriday",
+   "genero": "Conciertos y recitales",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
     "2026-12-13T17:00",
@@ -439,6 +439,17 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-01-30"
+   ]
+  },
+  {
+   "titulo": "Pitbull",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/pitbull-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-11"
    ]
   },
   {
