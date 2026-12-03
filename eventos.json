@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T07:37:49+00:00",
+ "actualizado": "2026-12-03T12:21:45+00:00",
  "eventos": [
   {
    "titulo": "Illapu",
@@ -25,22 +25,22 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Cuarteto de Nos",
+   "titulo": "Maná - Vivir sin aire Tour",
    "tipo": "musica",
-   "genero": "Rock",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/cuartetodenos",
+   "genero": "Pop-Rock",
+   "lugar": "Estadio Monumental, Macul",
+   "url": "https://www.puntoticket.com/mana",
    "fuente": "Puntoticket",
    "fechas": [
     "2026-12-05"
    ]
   },
   {
-   "titulo": "Maná - Vivir sin aire Tour",
+   "titulo": "Cuarteto de Nos",
    "tipo": "musica",
-   "genero": "Pop-Rock",
-   "lugar": "Estadio Monumental, Macul",
-   "url": "https://www.puntoticket.com/mana",
+   "genero": "Rock",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/cuartetodenos",
    "fuente": "Puntoticket",
    "fechas": [
     "2026-12-05"
@@ -102,6 +102,19 @@
    "fechas": [
     "2026-12-11",
     "2026-12-12"
+   ]
+  },
+  {
+   "titulo": "La Cava Jumbo 2026",
+   "tipo": "musica",
+   "genero": "Exposición",
+   "lugar": "Jardines El Mercurio, Vitacura",
+   "url": "https://www.puntoticket.com/la-cava-jumbo",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13"
    ]
   },
   {
@@ -311,6 +324,19 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Fan Fest Cruzado",
+   "tipo": "musica",
+   "genero": "Exposición",
+   "lugar": "Claro Arena, Las Condes",
+   "url": "https://www.puntoticket.com/fan-fest-cruzado",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-01-08",
+    "2027-01-09",
+    "2027-01-10"
+   ]
+  },
+  {
    "titulo": "Prima Facie - Festival Solo Zoco",
    "tipo": "teatro",
    "genero": "Teatro",
@@ -412,7 +438,7 @@
    "tipo": "musica",
    "genero": "Techno",
    "lugar": "Espacio Riesco, Huechuraba",
-   "url": "https://www.puntoticket.com/evento/respirapresenta-kuko-y-johannes-schuster",
+   "url": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster",
    "fuente": "Puntoticket",
    "fechas": [
     "2027-01-29"
@@ -442,17 +468,6 @@
    ]
   },
   {
-   "titulo": "Pitbull",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/pitbull-live-scl-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-11"
-   ]
-  },
-  {
    "titulo": "Lali + Miranda! - BOM [ BAILAR O MORIR TOUR ]",
    "tipo": "musica",
    "genero": "Pop",
@@ -475,6 +490,18 @@
    ]
   },
   {
+   "titulo": "Fuerza Regida",
+   "tipo": "musica",
+   "genero": "Regional Mexicano",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/fuerza-regida",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-28",
+    "2027-03-01"
+   ]
+  },
+  {
    "titulo": "Lp",
    "tipo": "musica",
    "genero": "Alternativa",
@@ -486,14 +513,14 @@
    ]
   },
   {
-   "titulo": "Epica - Rhapsody - The Final Shows",
+   "titulo": "Charlie Zaa",
    "tipo": "musica",
-   "genero": "Rock",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/epica-rhapsody",
+   "genero": "Boleros",
+   "lugar": "Teatro Caupolicán, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/charlie-zaa-teatro-caupolican-marzo-2027",
    "fuente": "Puntoticket",
    "fechas": [
-    "2027-03-06"
+    "2027-03-05"
    ]
   },
   {
@@ -506,6 +533,29 @@
     "2027-03-07T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/reflejos-de-macondo-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "C1: Tiempo | 2027",
+   "tipo": "concierto",
+   "genero": "Conciertos y recitales",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-03-12T19:00",
+    "2027-03-13T17:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/c1-tiempo-2027/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "C1: Romántica | 2026",
+   "tipo": "concierto",
+   "genero": "Conciertos y recitales",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-03-13T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/c1-romantica-2026/",
    "fuente": "Teatro Municipal"
   }
  ]
