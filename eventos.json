@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T12:21:45+00:00",
+ "actualizado": "2026-12-04T18:47:39+00:00",
  "eventos": [
   {
    "titulo": "Illapu",
@@ -513,17 +513,6 @@
    ]
   },
   {
-   "titulo": "Charlie Zaa",
-   "tipo": "musica",
-   "genero": "Boleros",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/charlie-zaa-teatro-caupolican-marzo-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-05"
-   ]
-  },
-  {
    "titulo": "Reflejos de macondo | 2026",
    "tipo": "concierto",
    "genero": "Grandes estrellas",
@@ -553,7 +542,8 @@
    "genero": "Conciertos y recitales",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2027-03-13T19:00"
+    "2027-03-13T19:00",
+    "2027-03-14T17:00"
    ],
    "url": "https://municipal.cl/espectaculos/c1-romantica-2026/",
    "fuente": "Teatro Municipal"
