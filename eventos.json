@@ -1,29 +1,6 @@
 {
- "actualizado": "2026-12-04T18:47:39+00:00",
+ "actualizado": "2026-12-05T18:41:01+00:00",
  "eventos": [
-  {
-   "titulo": "Illapu",
-   "tipo": "musica",
-   "genero": "Música",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/illapu-2026-teatro-caupolican-dic-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-04",
-    "2026-12-05"
-   ]
-  },
-  {
-   "titulo": "Concierto solidario | Verónica Villarroel",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-04T19:30"
-   ],
-   "url": "https://municipal.cl/espectaculos/concierto-solidario-veronica-villarroel-2026/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Maná - Vivir sin aire Tour",
    "tipo": "musica",
@@ -41,6 +18,17 @@
    "genero": "Rock",
    "lugar": "Santander Arena, Santiago Centro",
    "url": "https://www.puntoticket.com/cuartetodenos",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-05"
+   ]
+  },
+  {
+   "titulo": "Illapu",
+   "tipo": "musica",
+   "genero": "Música",
+   "lugar": "Teatro Caupolicán, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/illapu-2026-teatro-caupolican-dic-2026",
    "fuente": "Puntoticket",
    "fechas": [
     "2026-12-05"
@@ -80,6 +68,17 @@
    ],
    "url": "https://municipal.cl/espectaculos/studio-ghibli-sinfonico/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Slaughter to Prevail",
+   "tipo": "musica",
+   "genero": "Deathcore",
+   "lugar": "Teatro Coliseo, Santiago Centro",
+   "url": "https://www.puntoticket.com/slaughtertoprevail-coliseo",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-08"
+   ]
   },
   {
    "titulo": "Concierto «Queen sinfónico»",
@@ -510,6 +509,17 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-02-28"
+   ]
+  },
+  {
+   "titulo": "Genetics - A Trick of the Tail - 50 Aniversario",
+   "tipo": "musica",
+   "genero": "Rock",
+   "lugar": "Teatro Municipal de Santiago, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/genetics-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-06"
    ]
   },
   {
