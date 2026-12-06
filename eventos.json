@@ -1,38 +1,16 @@
 {
- "actualizado": "2026-12-05T18:41:01+00:00",
+ "actualizado": "2026-12-06T18:36:24+00:00",
  "eventos": [
   {
-   "titulo": "Maná - Vivir sin aire Tour",
-   "tipo": "musica",
-   "genero": "Pop-Rock",
-   "lugar": "Estadio Monumental, Macul",
-   "url": "https://www.puntoticket.com/mana",
-   "fuente": "Puntoticket",
+   "titulo": "C8 | 2025",
+   "tipo": "concierto",
+   "genero": "Conciertos y recitales",
+   "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-05"
-   ]
-  },
-  {
-   "titulo": "Cuarteto de Nos",
-   "tipo": "musica",
-   "genero": "Rock",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/cuartetodenos",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-05"
-   ]
-  },
-  {
-   "titulo": "Illapu",
-   "tipo": "musica",
-   "genero": "Música",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/illapu-2026-teatro-caupolican-dic-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-05"
-   ]
+    "2026-12-06T17:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/c8-2025/",
+   "fuente": "Teatro Municipal"
   },
   {
    "titulo": "C7: Réquiem de guerra | 2026",
@@ -40,22 +18,9 @@
    "genero": "Conciertos y recitales",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-05T19:00",
     "2026-12-06T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/c7-requiem-de-guerra-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "C8 | 2025",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-05T19:00",
-    "2026-12-06T17:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/c8-2025/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -90,6 +55,17 @@
    ],
    "url": "https://municipal.cl/espectaculos/concierto-queen-sinfonico-2026/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Javiera Mena",
+   "tipo": "musica",
+   "genero": "Electro Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/javiera-mena-2026",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-09"
+   ]
   },
   {
    "titulo": "Macha y El Bloque Depresivo",
@@ -509,6 +485,17 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-02-28"
+   ]
+  },
+  {
+   "titulo": "Sin Bandera - Escenas Tour 2027",
+   "tipo": "musica",
+   "genero": "Romántico",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/sin-bandera",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-02"
    ]
   },
   {
