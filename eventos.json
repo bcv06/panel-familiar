@@ -1,28 +1,6 @@
 {
- "actualizado": "2026-12-06T18:36:24+00:00",
+ "actualizado": "2026-12-07T23:40:08+00:00",
  "eventos": [
-  {
-   "titulo": "C8 | 2025",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-06T17:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/c8-2025/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "C7: Réquiem de guerra | 2026",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-06T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/c7-requiem-de-guerra-2026/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Studio Ghibli Sinfónico – 40 años",
    "tipo": "concierto",
@@ -203,17 +181,6 @@
     "2026-12-30T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Stewart Copeland",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-15T20:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/stewart-copeland/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -443,6 +410,17 @@
    ]
   },
   {
+   "titulo": "Pitbull",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/pitbull-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-11"
+   ]
+  },
+  {
    "titulo": "Lali + Miranda! - BOM [ BAILAR O MORIR TOUR ]",
    "tipo": "musica",
    "genero": "Pop",
@@ -499,17 +477,6 @@
    ]
   },
   {
-   "titulo": "Genetics - A Trick of the Tail - 50 Aniversario",
-   "tipo": "musica",
-   "genero": "Rock",
-   "lugar": "Teatro Municipal de Santiago, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/genetics-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-06"
-   ]
-  },
-  {
    "titulo": "Reflejos de macondo | 2026",
    "tipo": "concierto",
    "genero": "Grandes estrellas",
@@ -543,6 +510,28 @@
     "2027-03-14T17:00"
    ],
    "url": "https://municipal.cl/espectaculos/c1-romantica-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Babymonster",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/babymonster-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-16"
+   ]
+  },
+  {
+   "titulo": "Pianista Pierre-Laurent Aimard 2026",
+   "tipo": "concierto",
+   "genero": "Pianistas",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-03-17T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/pianista-pierre-laurent-aimard-2026/",
    "fuente": "Teatro Municipal"
   }
  ]
