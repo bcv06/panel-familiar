@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T22:49:07+00:00",
+ "actualizado": "2026-12-07T23:07:55+00:00",
  "estado": {
   "jumbo": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "santa": {
    "ok": true,
-   "encontrados": 13
+   "encontrados": 15
   },
   "unimarc": {
    "ok": false,
@@ -25,10 +25,10 @@
  "precios": {
   "palta": {
    "jumbo": {
-    "precio": 2490,
+    "precio": 3550,
     "nombre": "Palta Hass Malla 1 kg",
     "url": "https://www.jumbo.cl/palta-hass-jumbo-malla-1-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 2857,
@@ -37,10 +37,10 @@
     "fecha": "2026-11-06T13:00:00+00:00"
    },
    "santa": {
-    "precio": 1990,
+    "precio": 3590,
     "nombre": "Palta Hass Malla 1 kg",
     "url": "https://www.santaisabel.cl/palta-hass-malla-1-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 3490,
@@ -57,10 +57,10 @@
   },
   "platano": {
    "jumbo": {
-    "precio": 1450,
+    "precio": 1490,
     "nombre": "Plátano Extra Granel (5 a 6 un. Aprox)",
     "url": "https://www.jumbo.cl/platano-granel/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 1450,
@@ -69,10 +69,10 @@
     "fecha": "2026-11-06T13:00:00+00:00"
    },
    "santa": {
-    "precio": 1450,
+    "precio": 1490,
     "nombre": "Plátano Extra Granel (5 a 6 un. Aprox)",
     "url": "https://www.santaisabel.cl/platano-granel/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 1490,
@@ -89,10 +89,10 @@
   },
   "manzana": {
    "jumbo": {
-    "precio": 1990,
-    "nombre": "Manzana Sugarbee Granel",
-    "url": "https://www.jumbo.cl/manzana-sugar-bee-kg-1863058-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "precio": 2290,
+    "nombre": "Manzana Pink Lady Bolsa 1 kg",
+    "url": "https://www.jumbo.cl/manzana-pink-lady-bolsa-1-kilo/p",
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 2190,
@@ -104,7 +104,7 @@
     "precio": 2190,
     "nombre": "Manzana Jazz Export 1 kg",
     "url": "https://www.santaisabel.cl/manzana-jazz-export-1-kg-2001060/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 1990,
@@ -124,7 +124,7 @@
     "precio": 1845,
     "nombre": "Naranja Malla 2 kg",
     "url": "https://www.jumbo.cl/naranja-2-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 1745,
@@ -136,7 +136,7 @@
     "precio": 2850,
     "nombre": "Naranja Granel (2 a 3 un. Aprox)",
     "url": "https://www.santaisabel.cl/naranja-granel-2/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 1295,
@@ -153,10 +153,10 @@
   },
   "limon": {
    "jumbo": {
-    "precio": 995,
+    "precio": 1590,
     "nombre": "Limón Malla 1 kg",
     "url": "https://www.jumbo.cl/limon-jumbo-malla-1-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 1590,
@@ -165,10 +165,10 @@
     "fecha": "2026-11-06T13:00:00+00:00"
    },
    "santa": {
-    "precio": 995,
+    "precio": 1550,
     "nombre": "Limón Malla 1 kg",
     "url": "https://www.santaisabel.cl/limon-jumbo-malla-1-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 1490,
@@ -185,10 +185,10 @@
   },
   "frutilla": {
    "jumbo": {
-    "precio": 5833,
-    "nombre": "Frutilla Pote 300 g",
-    "url": "https://www.jumbo.cl/frutilla-hortifrut-pote-300-g-2/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "precio": 8980,
+    "nombre": "Frutilla 500 g",
+    "url": "https://www.jumbo.cl/frutilla-500-gr-hfrut/p",
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 6667,
@@ -208,7 +208,7 @@
     "precio": 6990,
     "nombre": "Cereza Exportación Granel",
     "url": "https://www.jumbo.cl/cereza-granel-2/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 4796,
@@ -226,7 +226,7 @@
     "precio": 5980,
     "nombre": "Cerezas Clamshell 500 g",
     "url": "https://www.santaisabel.cl/cerezas-clamshell-500-gramos-2017098/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    }
   },
   "kiwi": {
@@ -234,7 +234,7 @@
     "precio": 4390,
     "nombre": "Kiwi Exportación Granel",
     "url": "https://www.jumbo.cl/kiwi-granel/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 4190,
@@ -253,14 +253,20 @@
     "nombre": "Kiwi a Granel",
     "url": "https://www.tottus.cl/tottus-cl/articulo/116166534/kiwi",
     "fecha": "2026-11-06T13:00:00+00:00"
+   },
+   "santa": {
+    "precio": 3490,
+    "nombre": "Kiwi Granel",
+    "url": "https://www.santaisabel.cl/kiwi-1-kg-12-unidad-aprox-granel/p",
+    "fecha": "2026-12-07T23:07:55+00:00"
    }
   },
   "tomate": {
    "jumbo": {
-    "precio": 2090,
+    "precio": 2050,
     "nombre": "Tomate Larga Vida Granel (1 a 2 un. Aprox)",
     "url": "https://www.jumbo.cl/tomate-larga-vida-granel/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 2090,
@@ -279,6 +285,12 @@
     "nombre": "Tomate Larga Vida a Granel",
     "url": "https://www.tottus.cl/tottus-cl/articulo/116165192/tomate-larga-vida-xl",
     "fecha": "2026-11-06T13:00:00+00:00"
+   },
+   "santa": {
+    "precio": 2090,
+    "nombre": "Tomate Larga Vida Granel (1 a 2 un. Aprox)",
+    "url": "https://www.santaisabel.cl/tomate-larga-vida-granel/p",
+    "fecha": "2026-12-07T23:07:55+00:00"
    }
   },
   "lechuga": {
@@ -286,7 +298,7 @@
     "precio": 1250,
     "nombre": "Lechuga Española 1 un.",
     "url": "https://www.jumbo.cl/lechuga-espanola-unid/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 1245,
@@ -295,10 +307,10 @@
     "fecha": "2026-11-06T13:00:00+00:00"
    },
    "santa": {
-    "precio": 1390,
-    "nombre": "Lechuga Escarola 1 un.",
-    "url": "https://www.santaisabel.cl/lechuga-escarola-unid/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "precio": 1345,
+    "nombre": "Lechuga Escarola Bandeja 2 un.",
+    "url": "https://www.santaisabel.cl/lechuga-escarola-jumbo-2-unid/p",
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 1163,
@@ -318,7 +330,7 @@
     "precio": 1990,
     "nombre": "Cebolla Granel (1 a 2 un. Aprox)",
     "url": "https://www.jumbo.cl/cebolla-granel/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 1790,
@@ -330,7 +342,7 @@
     "precio": 1950,
     "nombre": "Cebolla Granel (1 a 2 un. Aprox)",
     "url": "https://www.santaisabel.cl/cebolla-granel/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 2050,
@@ -350,7 +362,7 @@
     "precio": 1798,
     "nombre": "Papa Malla 5 kg",
     "url": "https://www.jumbo.cl/papas-jumbo-malla-5-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 1845,
@@ -359,10 +371,10 @@
     "fecha": "2026-11-06T13:00:00+00:00"
    },
    "santa": {
-    "precio": 1875,
+    "precio": 1975,
     "nombre": "Papa Malla 2 kg",
     "url": "https://www.santaisabel.cl/papas-malla-2-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 1745,
@@ -382,7 +394,7 @@
     "precio": 1590,
     "nombre": "Zanahoria Bolsa 1 kg",
     "url": "https://www.jumbo.cl/zanahoria-jumbo-1-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 1590,
@@ -400,7 +412,7 @@
     "precio": 1590,
     "nombre": "Zanahoria Bolsa 1 kg",
     "url": "https://www.santaisabel.cl/zanahoria-1-kg/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    }
   },
   "zapallo": {
@@ -408,7 +420,7 @@
     "precio": 890,
     "nombre": "Zapallo Italiano 1 un.",
     "url": "https://www.jumbo.cl/zapallo-italiano-jumbo-unid/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 890,
@@ -420,7 +432,7 @@
     "precio": 950,
     "nombre": "Zapallo Italiano 1 un.",
     "url": "https://www.santaisabel.cl/zapallo-italiano-unid/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 950,
@@ -440,7 +452,7 @@
     "precio": 850,
     "nombre": "Pepino Ensalada 1 un.",
     "url": "https://www.jumbo.cl/pepino-ensalada-jumbo-unid/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 850,
@@ -452,7 +464,7 @@
     "precio": 850,
     "nombre": "Pepino Ensalada 1 un.",
     "url": "https://www.santaisabel.cl/pepino-ensalada-jumbo-unid/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "unimarc": {
     "precio": 890,
@@ -464,9 +476,9 @@
   "brocoli": {
    "jumbo": {
     "precio": 1590,
-    "nombre": "Brócoli Films 1 un.",
-    "url": "https://www.jumbo.cl/brocoli-jumbo-unid/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "nombre": "Brócolini Púrpura 1 un.",
+    "url": "https://www.jumbo.cl/brocolini-purpura-un-2017895/p",
+    "fecha": "2026-12-07T23:07:55+00:00"
    },
    "lider": {
     "precio": 1590,
@@ -490,7 +502,7 @@
     "precio": 1490,
     "nombre": "Brócoli Films 1 un.",
     "url": "https://www.santaisabel.cl/brocoli-unid/p",
-    "fecha": "2026-11-30T22:49:07+00:00"
+    "fecha": "2026-12-07T23:07:55+00:00"
    }
   }
  }
