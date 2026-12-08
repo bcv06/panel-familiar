@@ -1,17 +1,6 @@
 {
- "actualizado": "2026-12-07T23:40:08+00:00",
+ "actualizado": "2026-12-08T21:49:16+00:00",
  "eventos": [
-  {
-   "titulo": "Studio Ghibli Sinfónico – 40 años",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-07T18:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/studio-ghibli-sinfonico/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Slaughter to Prevail",
    "tipo": "musica",
@@ -68,6 +57,17 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13"
+   ]
+  },
+  {
+   "titulo": "Catalina y Las Bordonas de Oro 2026",
+   "tipo": "musica",
+   "genero": "Boleros",
+   "lugar": "Teatro Caupolicán, Santiago Centro",
+   "url": "https://www.puntoticket.com/catalina-y-las-bordonas-de-oro-2026",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-11"
    ]
   },
   {
@@ -206,6 +206,17 @@
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-y-clarita-en-el-reino-de-los-confites-2026/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Concierto Sinfónico Nacional",
+   "tipo": "concierto",
+   "genero": "Sinfonía",
+   "lugar": "Estadio Nacional, Ñuñoa",
+   "url": "https://www.puntoticket.com/concierto-sinfonico-nacional",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-19"
+   ]
   },
   {
    "titulo": "Caribe Music Fest",
@@ -376,17 +387,6 @@
    ]
   },
   {
-   "titulo": "Respira Presenta Kuko y Johannes Schuster",
-   "tipo": "musica",
-   "genero": "Techno",
-   "lugar": "Espacio Riesco, Huechuraba",
-   "url": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-01-29"
-   ]
-  },
-  {
    "titulo": "Molly Bloom - Festival Solo Zoco",
    "tipo": "teatro",
    "genero": "Teatro",
@@ -513,7 +513,7 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Babymonster",
+   "titulo": "Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO",
    "tipo": "musica",
    "genero": "Pop",
    "lugar": "Santander Arena, Santiago Centro",
