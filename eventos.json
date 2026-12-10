@@ -1,28 +1,6 @@
 {
- "actualizado": "2026-12-08T21:49:16+00:00",
+ "actualizado": "2026-12-10T00:40:55+00:00",
  "eventos": [
-  {
-   "titulo": "Slaughter to Prevail",
-   "tipo": "musica",
-   "genero": "Deathcore",
-   "lugar": "Teatro Coliseo, Santiago Centro",
-   "url": "https://www.puntoticket.com/slaughtertoprevail-coliseo",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-08"
-   ]
-  },
-  {
-   "titulo": "Concierto «Queen sinfónico»",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-08T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/concierto-queen-sinfonico-2026/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Javiera Mena",
    "tipo": "musica",
@@ -184,6 +162,17 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Stewart Copeland",
+   "tipo": "concierto",
+   "genero": "Conciertos y recitales",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-15T20:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/stewart-copeland/",
+   "fuente": "Teatro Municipal"
+  },
+  {
    "titulo": "Cascanueces y Clarita en el Reino de los Confites",
    "tipo": "ballet",
    "genero": "Ballet y danza",
@@ -206,17 +195,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-y-clarita-en-el-reino-de-los-confites-2026/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Concierto Sinfónico Nacional",
-   "tipo": "concierto",
-   "genero": "Sinfonía",
-   "lugar": "Estadio Nacional, Ñuñoa",
-   "url": "https://www.puntoticket.com/concierto-sinfonico-nacional",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-19"
-   ]
   },
   {
    "titulo": "Caribe Music Fest",
@@ -263,6 +241,17 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "La Floripondio + Hesse Kassel",
+   "tipo": "musica",
+   "genero": "Rock",
+   "lugar": "Teatro Coliseo, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/lafloripondio-hessekassel",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-01-02"
+   ]
+  },
+  {
    "titulo": "Cascanueces | Enero 2024",
    "tipo": "ballet",
    "genero": "Ballet y danza",
@@ -275,19 +264,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-enero-2024/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Fan Fest Cruzado",
-   "tipo": "musica",
-   "genero": "Exposición",
-   "lugar": "Claro Arena, Las Condes",
-   "url": "https://www.puntoticket.com/fan-fest-cruzado",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-01-08",
-    "2027-01-09",
-    "2027-01-10"
-   ]
   },
   {
    "titulo": "Prima Facie - Festival Solo Zoco",
@@ -387,6 +363,17 @@
    ]
   },
   {
+   "titulo": "Respira Presenta Kuko y Johannes Schuster",
+   "tipo": "musica",
+   "genero": "Techno",
+   "lugar": "Espacio Riesco, Huechuraba",
+   "url": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-01-29"
+   ]
+  },
+  {
    "titulo": "Molly Bloom - Festival Solo Zoco",
    "tipo": "teatro",
    "genero": "Teatro",
@@ -440,18 +427,6 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-02-23"
-   ]
-  },
-  {
-   "titulo": "Fuerza Regida",
-   "tipo": "musica",
-   "genero": "Regional Mexicano",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/fuerza-regida",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-28",
-    "2027-03-01"
    ]
   },
   {
@@ -532,6 +507,28 @@
     "2027-03-17T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/pianista-pierre-laurent-aimard-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Ricardo Montaner - El Último Regreso",
+   "tipo": "musica",
+   "genero": "Romántico",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/ricardo-montaner-el-ultimo-regreso-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-18"
+   ]
+  },
+  {
+   "titulo": "Bach Santiago – Música UC 2027",
+   "tipo": "concierto",
+   "genero": "Conciertos y recitales",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-03-19T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/uc-concierto-bach-santiago-2027/",
    "fuente": "Teatro Municipal"
   }
  ]
