@@ -1,17 +1,6 @@
 {
- "actualizado": "2026-12-10T00:40:55+00:00",
+ "actualizado": "2026-12-11T03:05:58+00:00",
  "eventos": [
-  {
-   "titulo": "Javiera Mena",
-   "tipo": "musica",
-   "genero": "Electro Pop",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/javiera-mena-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-09"
-   ]
-  },
   {
    "titulo": "Macha y El Bloque Depresivo",
    "tipo": "musica",
@@ -162,17 +151,6 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Stewart Copeland",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-15T20:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/stewart-copeland/",
-   "fuente": "Teatro Municipal"
-  },
-  {
    "titulo": "Cascanueces y Clarita en el Reino de los Confites",
    "tipo": "ballet",
    "genero": "Ballet y danza",
@@ -239,17 +217,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/gala-colores-de-espana-escuela-de-ballet-del-municipal-de-santiago/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "La Floripondio + Hesse Kassel",
-   "tipo": "musica",
-   "genero": "Rock",
-   "lugar": "Teatro Coliseo, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/lafloripondio-hessekassel",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-01-02"
-   ]
   },
   {
    "titulo": "Cascanueces | Enero 2024",
@@ -452,6 +419,17 @@
    ]
   },
   {
+   "titulo": "Epica - Rhapsody - The Final Shows",
+   "tipo": "musica",
+   "genero": "Rock",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/epica-rhapsody",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-06"
+   ]
+  },
+  {
    "titulo": "Reflejos de macondo | 2026",
    "tipo": "concierto",
    "genero": "Grandes estrellas",
@@ -526,10 +504,47 @@
    "genero": "Conciertos y recitales",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2027-03-19T19:00"
+    "2027-03-19T19:00",
+    "2027-03-20T12:00",
+    "2027-03-20T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/uc-concierto-bach-santiago-2027/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "C2: Sinfonía secreta | 2026",
+   "tipo": "concierto",
+   "genero": "Conciertos y recitales",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-03-20T19:00",
+    "2027-03-21T17:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/c2-sinfonia-secreta-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "LOVE THE 90'S - Espacio Riesco 2027",
+   "tipo": "musica",
+   "genero": "Festival",
+   "lugar": "Espacio Riesco, Huechuraba",
+   "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-21"
+   ]
+  },
+  {
+   "titulo": "Ha*Ash - No Me Hablen De Amor Tour",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/ha-ash",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-21",
+    "2027-03-22"
+   ]
   }
  ]
 }
