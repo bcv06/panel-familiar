@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T03:05:58+00:00",
+ "actualizado": "2026-12-12T03:04:32+00:00",
  "eventos": [
   {
    "titulo": "Macha y El Bloque Depresivo",
@@ -9,7 +9,6 @@
    "url": "https://www.puntoticket.com/macha-y-el-bloque-depresivo",
    "fuente": "Puntoticket",
    "fechas": [
-    "2026-12-11",
     "2026-12-12"
    ]
   },
@@ -21,20 +20,8 @@
    "url": "https://www.puntoticket.com/la-cava-jumbo",
    "fuente": "Puntoticket",
    "fechas": [
-    "2026-12-11",
     "2026-12-12",
     "2026-12-13"
-   ]
-  },
-  {
-   "titulo": "Catalina y Las Bordonas de Oro 2026",
-   "tipo": "musica",
-   "genero": "Boleros",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/catalina-y-las-bordonas-de-oro-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-11"
    ]
   },
   {
@@ -173,6 +160,17 @@
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-y-clarita-en-el-reino-de-los-confites-2026/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Concierto Sinfónico Nacional",
+   "tipo": "concierto",
+   "genero": "Sinfonía",
+   "lugar": "Estadio Nacional, Ñuñoa",
+   "url": "https://www.puntoticket.com/concierto-sinfonico-nacional",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-19"
+   ]
   },
   {
    "titulo": "Caribe Music Fest",
@@ -330,17 +328,6 @@
    ]
   },
   {
-   "titulo": "Respira Presenta Kuko y Johannes Schuster",
-   "tipo": "musica",
-   "genero": "Techno",
-   "lugar": "Espacio Riesco, Huechuraba",
-   "url": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-01-29"
-   ]
-  },
-  {
    "titulo": "Molly Bloom - Festival Solo Zoco",
    "tipo": "teatro",
    "genero": "Teatro",
@@ -361,17 +348,6 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-01-30"
-   ]
-  },
-  {
-   "titulo": "Pitbull",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/pitbull-live-scl-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-11"
    ]
   },
   {
@@ -419,17 +395,6 @@
    ]
   },
   {
-   "titulo": "Epica - Rhapsody - The Final Shows",
-   "tipo": "musica",
-   "genero": "Rock",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/epica-rhapsody",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-06"
-   ]
-  },
-  {
    "titulo": "Reflejos de macondo | 2026",
    "tipo": "concierto",
    "genero": "Grandes estrellas",
@@ -440,6 +405,28 @@
    ],
    "url": "https://municipal.cl/espectaculos/reflejos-de-macondo-2026/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Lola Young - Side Show Lolla 2027",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Cúpula Parque O'Higgins, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/lola-young-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-11"
+   ]
+  },
+  {
+   "titulo": "Tomora - Side Show Lolla 2027",
+   "tipo": "musica",
+   "genero": "Pop Alternativo",
+   "lugar": "Teatro Caupolicán, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/tomora-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-11"
+   ]
   },
   {
    "titulo": "C1: Tiempo | 2027",
@@ -466,11 +453,44 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Angine de Poitrine - Side Show Lolla 2027",
+   "tipo": "musica",
+   "genero": "Rock Alternativo",
+   "lugar": "Teatro Coliseo, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/angine-de-poitrine-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-15"
+   ]
+  },
+  {
    "titulo": "Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO",
    "tipo": "musica",
    "genero": "Pop",
    "lugar": "Santander Arena, Santiago Centro",
    "url": "https://www.puntoticket.com/babymonster-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-16"
+   ]
+  },
+  {
+   "titulo": "Malcolm Todd - Side Show Lolla 2027",
+   "tipo": "musica",
+   "genero": "Indie Pop",
+   "lugar": "Cúpula Parque O'Higgins, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/malcolm-todd-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-16"
+   ]
+  },
+  {
+   "titulo": "Geese - Side Show Lolla 2027",
+   "tipo": "musica",
+   "genero": "Rock",
+   "lugar": "Teatro Coliseo, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/geese-2027",
    "fuente": "Puntoticket",
    "fechas": [
     "2027-03-16"
