@@ -1,52 +1,6 @@
 {
- "actualizado": "2026-12-12T03:04:32+00:00",
+ "actualizado": "2026-12-13T01:52:13+00:00",
  "eventos": [
-  {
-   "titulo": "Macha y El Bloque Depresivo",
-   "tipo": "musica",
-   "genero": "Boleros",
-   "lugar": "Estadio Nacional, Ñuñoa",
-   "url": "https://www.puntoticket.com/macha-y-el-bloque-depresivo",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-12"
-   ]
-  },
-  {
-   "titulo": "La Cava Jumbo 2026",
-   "tipo": "musica",
-   "genero": "Exposición",
-   "lugar": "Jardines El Mercurio, Vitacura",
-   "url": "https://www.puntoticket.com/la-cava-jumbo",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-12",
-    "2026-12-13"
-   ]
-  },
-  {
-   "titulo": "Katseye - EL GRAN CONCIERTO, TRIBUTE EXPERIENCE TOUR",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Teatro Coliseo, Santiago Centro",
-   "url": "https://www.puntoticket.com/katseye-el-gran-concierto-tribute-experience-tour",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-12",
-    "2026-12-13"
-   ]
-  },
-  {
-   "titulo": "Los Vasquez - El Último Movistar Arena",
-   "tipo": "musica",
-   "genero": "Pop Latino",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/los-vasquez-el-ultimo-movistar-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-12"
-   ]
-  },
   {
    "titulo": "Ballet familiar: Clarita y su amigo Cascanueces",
    "tipo": "ballet",
@@ -73,6 +27,28 @@
    ],
    "url": "https://municipal.cl/espectaculos/asmik-grigorian-2026/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "La Cava Jumbo 2026",
+   "tipo": "musica",
+   "genero": "Exposición",
+   "lugar": "Jardines El Mercurio, Vitacura",
+   "url": "https://www.puntoticket.com/la-cava-jumbo",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-13"
+   ]
+  },
+  {
+   "titulo": "Katseye - EL GRAN CONCIERTO, TRIBUTE EXPERIENCE TOUR",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Teatro Coliseo, Santiago Centro",
+   "url": "https://www.puntoticket.com/katseye-el-gran-concierto-tribute-experience-tour",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-13"
+   ]
   },
   {
    "titulo": "Concierto familiar: Canta, baila y aprende junto a Peces Sexteto",
@@ -351,6 +327,17 @@
    ]
   },
   {
+   "titulo": "Pitbull",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/pitbull-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-11"
+   ]
+  },
+  {
    "titulo": "Lali + Miranda! - BOM [ BAILAR O MORIR TOUR ]",
    "tipo": "musica",
    "genero": "Pop",
@@ -370,17 +357,6 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-02-23"
-   ]
-  },
-  {
-   "titulo": "Lp",
-   "tipo": "musica",
-   "genero": "Alternativa",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/lp-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-28"
    ]
   },
   {
