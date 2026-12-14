@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T01:52:13+00:00",
+ "actualizado": "2026-12-14T01:37:41+00:00",
  "eventos": [
   {
    "titulo": "Ballet familiar: Clarita y su amigo Cascanueces",
@@ -7,8 +7,6 @@
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-12T12:00",
-    "2026-12-12T16:00",
     "2026-12-13T12:00",
     "2026-12-13T16:00",
     "2026-12-19T12:00",
@@ -16,39 +14,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/ballet-familiar-clarita-y-su-amigo-cascanueces-2026/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Asmik Grigorian | 2026",
-   "tipo": "concierto",
-   "genero": "Grandes estrellas",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-12T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/asmik-grigorian-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "La Cava Jumbo 2026",
-   "tipo": "musica",
-   "genero": "Exposición",
-   "lugar": "Jardines El Mercurio, Vitacura",
-   "url": "https://www.puntoticket.com/la-cava-jumbo",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-13"
-   ]
-  },
-  {
-   "titulo": "Katseye - EL GRAN CONCIERTO, TRIBUTE EXPERIENCE TOUR",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Teatro Coliseo, Santiago Centro",
-   "url": "https://www.puntoticket.com/katseye-el-gran-concierto-tribute-experience-tour",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-13"
-   ]
   },
   {
    "titulo": "Concierto familiar: Canta, baila y aprende junto a Peces Sexteto",
@@ -360,6 +325,17 @@
    ]
   },
   {
+   "titulo": "Lp",
+   "tipo": "musica",
+   "genero": "Alternativa",
+   "lugar": "Teatro Caupolicán, Santiago Centro",
+   "url": "https://www.puntoticket.com/lp-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-28"
+   ]
+  },
+  {
    "titulo": "Sin Bandera - Escenas Tour 2027",
    "tipo": "musica",
    "genero": "Romántico",
@@ -368,6 +344,17 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-03-02"
+   ]
+  },
+  {
+   "titulo": "Epica - Rhapsody - The Final Shows",
+   "tipo": "musica",
+   "genero": "Rock",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/epica-rhapsody",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-06"
    ]
   },
   {
