@@ -1,41 +1,37 @@
 {
- "actualizado": "2026-12-14T01:37:41+00:00",
+ "actualizado": "2026-12-15T07:25:02+00:00",
  "eventos": [
+  {
+   "titulo": "Cascanueces | 2026",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-15T19:00",
+    "2026-12-18T19:00",
+    "2026-12-19T19:00",
+    "2026-12-21T19:00",
+    "2026-12-22T19:00",
+    "2026-12-23T19:00",
+    "2026-12-26T19:00",
+    "2026-12-28T19:00",
+    "2026-12-30T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
+   "fuente": "Teatro Municipal"
+  },
   {
    "titulo": "Ballet familiar: Clarita y su amigo Cascanueces",
    "tipo": "ballet",
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-13T12:00",
-    "2026-12-13T16:00",
+    "2026-12-17T16:00",
+    "2026-12-18T16:00",
     "2026-12-19T12:00",
     "2026-12-19T16:00"
    ],
    "url": "https://municipal.cl/espectaculos/ballet-familiar-clarita-y-su-amigo-cascanueces-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Concierto familiar: Canta, baila y aprende junto a Peces Sexteto",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-13T12:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/concierto-familiar-canta-baila-y-aprende-junto-a-peces-sexteto/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Concierto: «El universo de John Williams»",
-   "tipo": "concierto",
-   "genero": "Conciertos y recitales",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-13T17:00",
-    "2026-12-13T20:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/concierto-el-universo-de-john-williams/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -44,7 +40,6 @@
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-13T19:00",
     "2026-12-17T19:00",
     "2026-12-18T19:00",
     "2026-12-19T19:00",
@@ -59,24 +54,15 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Cascanueces | 2026",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
+   "titulo": "Aqross - The Sky - El Debut",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Teatro Caupolicán, Santiago Centro",
+   "url": "https://www.puntoticket.com/aqross",
+   "fuente": "Puntoticket",
    "fechas": [
-    "2026-12-14T19:00",
-    "2026-12-15T19:00",
-    "2026-12-18T19:00",
-    "2026-12-19T19:00",
-    "2026-12-21T19:00",
-    "2026-12-22T19:00",
-    "2026-12-23T19:00",
-    "2026-12-26T19:00",
-    "2026-12-28T19:00",
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
-   "fuente": "Teatro Municipal"
+    "2026-12-18"
+   ]
   },
   {
    "titulo": "Cascanueces y Clarita en el Reino de los Confites",
@@ -147,7 +133,7 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Gala «Colores de España» – Escuela de Ballet de Santiago",
+   "titulo": "Ballet «Colores de España»",
    "tipo": "ballet",
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
@@ -269,6 +255,17 @@
    ]
   },
   {
+   "titulo": "Histeria de Chile - Nacho Navarrete",
+   "tipo": "teatro",
+   "genero": "Teatro",
+   "lugar": "Teatro Zoco, Lo Barnechea",
+   "url": "https://www.puntoticket.com/evento/histeria-de-chile-teatro-zoco-enero-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-01-27"
+   ]
+  },
+  {
    "titulo": "Molly Bloom - Festival Solo Zoco",
    "tipo": "teatro",
    "genero": "Teatro",
@@ -347,14 +344,14 @@
    ]
   },
   {
-   "titulo": "Epica - Rhapsody - The Final Shows",
+   "titulo": "Alejandro Sanz",
    "tipo": "musica",
-   "genero": "Rock",
+   "genero": "Romántico",
    "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/epica-rhapsody",
+   "url": "https://www.puntoticket.com/alejandro-sanz-live-scl-2027",
    "fuente": "Puntoticket",
    "fechas": [
-    "2027-03-06"
+    "2027-03-04"
    ]
   },
   {
@@ -416,17 +413,6 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Angine de Poitrine - Side Show Lolla 2027",
-   "tipo": "musica",
-   "genero": "Rock Alternativo",
-   "lugar": "Teatro Coliseo, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/angine-de-poitrine-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-15"
-   ]
-  },
-  {
    "titulo": "Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO",
    "tipo": "musica",
    "genero": "Pop",
@@ -443,17 +429,6 @@
    "genero": "Indie Pop",
    "lugar": "Cúpula Parque O'Higgins, Santiago Centro",
    "url": "https://www.puntoticket.com/evento/malcolm-todd-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-16"
-   ]
-  },
-  {
-   "titulo": "Geese - Side Show Lolla 2027",
-   "tipo": "musica",
-   "genero": "Rock",
-   "lugar": "Teatro Coliseo, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/geese-2027",
    "fuente": "Puntoticket",
    "fechas": [
     "2027-03-16"
