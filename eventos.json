@@ -1,25 +1,6 @@
 {
- "actualizado": "2026-12-15T07:25:02+00:00",
+ "actualizado": "2026-12-16T04:41:32+00:00",
  "eventos": [
-  {
-   "titulo": "Cascanueces | 2026",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-15T19:00",
-    "2026-12-18T19:00",
-    "2026-12-19T19:00",
-    "2026-12-21T19:00",
-    "2026-12-22T19:00",
-    "2026-12-23T19:00",
-    "2026-12-26T19:00",
-    "2026-12-28T19:00",
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Ballet familiar: Clarita y su amigo Cascanueces",
    "tipo": "ballet",
@@ -89,11 +70,40 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Cascanueces | 2026",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-18T19:00",
+    "2026-12-19T19:00",
+    "2026-12-21T19:00",
+    "2026-12-22T19:00",
+    "2026-12-23T19:00",
+    "2026-12-26T19:00",
+    "2026-12-28T19:00",
+    "2026-12-30T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
    "titulo": "Concierto Sinfónico Nacional",
    "tipo": "concierto",
    "genero": "Sinfonía",
    "lugar": "Estadio Nacional, Ñuñoa",
    "url": "https://www.puntoticket.com/concierto-sinfonico-nacional",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-19"
+   ]
+  },
+  {
+   "titulo": "Crave - Crave Experience 2026",
+   "tipo": "musica",
+   "genero": "Festival",
+   "lugar": "Parque de los gasómetros, Estación Central",
+   "url": "https://www.puntoticket.com/evento/crave-experience-2026",
    "fuente": "Puntoticket",
    "fechas": [
     "2026-12-19"
@@ -289,17 +299,6 @@
    ]
   },
   {
-   "titulo": "Pitbull",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/pitbull-live-scl-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-11"
-   ]
-  },
-  {
    "titulo": "Lali + Miranda! - BOM [ BAILAR O MORIR TOUR ]",
    "tipo": "musica",
    "genero": "Pop",
@@ -319,17 +318,6 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-02-23"
-   ]
-  },
-  {
-   "titulo": "Lp",
-   "tipo": "musica",
-   "genero": "Alternativa",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/lp-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-28"
    ]
   },
   {
@@ -365,17 +353,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/reflejos-de-macondo-2026/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Lola Young - Side Show Lolla 2027",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Cúpula Parque O'Higgins, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/lola-young-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-11"
-   ]
   },
   {
    "titulo": "Tomora - Side Show Lolla 2027",
@@ -503,6 +480,17 @@
     "2027-03-21",
     "2027-03-22"
    ]
+  },
+  {
+   "titulo": "Bach Santiago 56 | 2026",
+   "tipo": "concierto",
+   "genero": "Conciertos y recitales",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-03-26T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/bach-santiago-56-2026/",
+   "fuente": "Teatro Municipal"
   }
  ]
 }
