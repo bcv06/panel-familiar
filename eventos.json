@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T04:41:32+00:00",
+ "actualizado": "2026-12-16T19:50:13+00:00",
  "eventos": [
   {
    "titulo": "Ballet familiar: Clarita y su amigo Cascanueces",
@@ -86,17 +86,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Concierto Sinfónico Nacional",
-   "tipo": "concierto",
-   "genero": "Sinfonía",
-   "lugar": "Estadio Nacional, Ñuñoa",
-   "url": "https://www.puntoticket.com/concierto-sinfonico-nacional",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-19"
-   ]
   },
   {
    "titulo": "Crave - Crave Experience 2026",
@@ -406,6 +395,17 @@
    "genero": "Indie Pop",
    "lugar": "Cúpula Parque O'Higgins, Santiago Centro",
    "url": "https://www.puntoticket.com/evento/malcolm-todd-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-16"
+   ]
+  },
+  {
+   "titulo": "Geese - Side Show Lolla 2027",
+   "tipo": "musica",
+   "genero": "Rock",
+   "lugar": "Teatro Coliseo, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/geese-2027",
    "fuente": "Puntoticket",
    "fechas": [
     "2027-03-16"
