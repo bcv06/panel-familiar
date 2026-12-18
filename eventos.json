@@ -1,39 +1,6 @@
 {
- "actualizado": "2026-12-17T16:18:25+00:00",
+ "actualizado": "2026-12-18T16:09:28+00:00",
  "eventos": [
-  {
-   "titulo": "Ballet familiar: Clarita y su amigo Cascanueces",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-17T16:00",
-    "2026-12-18T16:00",
-    "2026-12-19T12:00",
-    "2026-12-19T16:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/ballet-familiar-clarita-y-su-amigo-cascanueces-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Cascanueces",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-17T19:00",
-    "2026-12-18T19:00",
-    "2026-12-19T19:00",
-    "2026-12-21T19:00",
-    "2026-12-23T19:00",
-    "2026-12-26T19:00",
-    "2026-12-27T19:00",
-    "2026-12-29T19:00",
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Aqross - The Sky - El Debut",
    "tipo": "musica",
@@ -70,6 +37,19 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Ballet familiar: Clarita y su amigo Cascanueces",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-18T16:00",
+    "2026-12-19T12:00",
+    "2026-12-19T16:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/ballet-familiar-clarita-y-su-amigo-cascanueces-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
    "titulo": "Cascanueces | 2026",
    "tipo": "ballet",
    "genero": "Ballet y danza",
@@ -88,6 +68,24 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Cascanueces",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-18T19:00",
+    "2026-12-19T19:00",
+    "2026-12-21T19:00",
+    "2026-12-23T19:00",
+    "2026-12-26T19:00",
+    "2026-12-27T19:00",
+    "2026-12-29T19:00",
+    "2026-12-30T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
+   "fuente": "Teatro Municipal"
+  },
+  {
    "titulo": "Crave - Crave Experience 2026",
    "tipo": "musica",
    "genero": "Festival",
@@ -96,6 +94,17 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2026-12-19"
+   ]
+  },
+  {
+   "titulo": "Caribe Music Fest",
+   "tipo": "musica",
+   "genero": "Festival",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/caribe-music-fest-2026",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2026-12-21"
    ]
   },
   {
@@ -299,17 +308,6 @@
    ]
   },
   {
-   "titulo": "Sin Bandera - Escenas Tour 2027",
-   "tipo": "musica",
-   "genero": "Romántico",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/sin-bandera",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-02"
-   ]
-  },
-  {
    "titulo": "Alejandro Sanz",
    "tipo": "musica",
    "genero": "Romántico",
@@ -379,22 +377,22 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO",
+   "titulo": "Malcolm Todd - Side Show Lolla 2027",
    "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/babymonster-live-scl-2027",
+   "genero": "Indie Pop",
+   "lugar": "Cúpula Parque O'Higgins, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/malcolm-todd-2027",
    "fuente": "Puntoticket",
    "fechas": [
     "2027-03-16"
    ]
   },
   {
-   "titulo": "Malcolm Todd - Side Show Lolla 2027",
+   "titulo": "Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO",
    "tipo": "musica",
-   "genero": "Indie Pop",
-   "lugar": "Cúpula Parque O'Higgins, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/malcolm-todd-2027",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/babymonster-live-scl-2027",
    "fuente": "Puntoticket",
    "fechas": [
     "2027-03-16"
@@ -476,9 +474,23 @@
    "genero": "Conciertos y recitales",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2027-03-26T19:00"
+    "2027-03-26T19:00",
+    "2027-03-28T12:00",
+    "2027-03-28T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/bach-santiago-56-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "C3: El universo según Mahler | 2026",
+   "tipo": "concierto",
+   "genero": "Conciertos y recitales",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-03-27T19:00",
+    "2027-03-28T17:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/c3-el-universo-segun-mahler-2026/",
    "fuente": "Teatro Municipal"
   }
  ]
