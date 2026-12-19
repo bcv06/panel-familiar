@@ -1,16 +1,28 @@
 {
- "actualizado": "2026-12-18T16:09:28+00:00",
+ "actualizado": "2026-12-19T15:25:54+00:00",
  "eventos": [
   {
-   "titulo": "Aqross - The Sky - El Debut",
+   "titulo": "Crave - Crave Experience 2026",
    "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/aqross",
+   "genero": "Festival",
+   "lugar": "Parque de los gasómetros, Estación Central",
+   "url": "https://www.puntoticket.com/evento/crave-experience-2026",
    "fuente": "Puntoticket",
    "fechas": [
-    "2026-12-18"
+    "2026-12-19"
    ]
+  },
+  {
+   "titulo": "Ballet familiar: Clarita y su amigo Cascanueces",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-19T12:00",
+    "2026-12-19T16:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/ballet-familiar-clarita-y-su-amigo-cascanueces-2026/",
+   "fuente": "Teatro Municipal"
   },
   {
    "titulo": "Cascanueces y Clarita en el Reino de los Confites",
@@ -18,7 +30,6 @@
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-18T15:00",
     "2026-12-19T15:00"
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-y-clarita-en-el-reino-de-los-confites/",
@@ -30,23 +41,9 @@
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-18T15:30",
     "2026-12-19T15:30"
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-y-clarita-en-el-reino-de-los-confites-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Ballet familiar: Clarita y su amigo Cascanueces",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-18T16:00",
-    "2026-12-19T12:00",
-    "2026-12-19T16:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/ballet-familiar-clarita-y-su-amigo-cascanueces-2026/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -55,7 +52,6 @@
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-18T19:00",
     "2026-12-19T19:00",
     "2026-12-21T19:00",
     "2026-12-22T19:00",
@@ -73,7 +69,6 @@
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-18T19:00",
     "2026-12-19T19:00",
     "2026-12-21T19:00",
     "2026-12-23T19:00",
@@ -84,17 +79,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Crave - Crave Experience 2026",
-   "tipo": "musica",
-   "genero": "Festival",
-   "lugar": "Parque de los gasómetros, Estación Central",
-   "url": "https://www.puntoticket.com/evento/crave-experience-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-19"
-   ]
   },
   {
    "titulo": "Caribe Music Fest",
@@ -308,6 +292,17 @@
    ]
   },
   {
+   "titulo": "Sin Bandera - Escenas Tour 2027",
+   "tipo": "musica",
+   "genero": "Romántico",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/sin-bandera",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-02"
+   ]
+  },
+  {
    "titulo": "Alejandro Sanz",
    "tipo": "musica",
    "genero": "Romántico",
@@ -374,6 +369,17 @@
     "2027-03-14T17:00"
    ],
    "url": "https://municipal.cl/espectaculos/c1-romantica-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Joe Vasconcellos: «El despertar del sol»",
+   "tipo": "concierto",
+   "genero": "Conciertos y recitales",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-03-14T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/joe-vasconcellos-el-despertar-del-sol/",
    "fuente": "Teatro Municipal"
   },
   {
