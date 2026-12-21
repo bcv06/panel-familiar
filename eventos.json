@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T15:36:21+00:00",
+ "actualizado": "2026-12-21T19:43:15+00:00",
  "eventos": [
   {
    "titulo": "Caribe Music Fest",
@@ -89,6 +89,18 @@
     "2027-01-07T18:00"
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-enero-2024/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Teatro Biobío – Cascanueces / Concepción",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-01-07T19:00",
+    "2027-01-08T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/teatro-biobio-cascanueces-concepcion/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -290,28 +302,6 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Tomora - Side Show Lolla 2027",
-   "tipo": "musica",
-   "genero": "Pop Alternativo",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/tomora-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-11"
-   ]
-  },
-  {
-   "titulo": "Lola Young - Side Show Lolla 2027",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Cúpula Parque O'Higgins, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/lola-young-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-11"
-   ]
-  },
-  {
    "titulo": "C1: Tiempo | 2027",
    "tipo": "concierto",
    "genero": "Conciertos y recitales",
@@ -416,17 +406,6 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "LOVE THE 90'S - Espacio Riesco 2027",
-   "tipo": "musica",
-   "genero": "Festival",
-   "lugar": "Espacio Riesco, Huechuraba",
-   "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-21"
-   ]
-  },
-  {
    "titulo": "Ha*Ash - No Me Hablen De Amor Tour",
    "tipo": "musica",
    "genero": "Pop",
@@ -436,6 +415,17 @@
    "fechas": [
     "2027-03-21",
     "2027-03-22"
+   ]
+  },
+  {
+   "titulo": "LOVE THE 90'S - Espacio Riesco 2027",
+   "tipo": "musica",
+   "genero": "Festival",
+   "lugar": "Espacio Riesco, Huechuraba",
+   "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-21"
    ]
   },
   {
