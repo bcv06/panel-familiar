@@ -1,49 +1,6 @@
 {
- "actualizado": "2026-12-21T19:43:15+00:00",
+ "actualizado": "2026-12-22T17:26:41+00:00",
  "eventos": [
-  {
-   "titulo": "Caribe Music Fest",
-   "tipo": "musica",
-   "genero": "Festival",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/caribe-music-fest-2026",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2026-12-21"
-   ]
-  },
-  {
-   "titulo": "Cascanueces | 2026",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-21T19:00",
-    "2026-12-22T19:00",
-    "2026-12-23T19:00",
-    "2026-12-26T19:00",
-    "2026-12-28T19:00",
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Cascanueces",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-21T19:00",
-    "2026-12-23T19:00",
-    "2026-12-26T19:00",
-    "2026-12-27T19:00",
-    "2026-12-29T19:00",
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "El arcoíris y las flores – Escuela de Ballet de Santiago",
    "tipo": "ballet",
@@ -56,6 +13,21 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Cascanueces | 2026",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-22T19:00",
+    "2026-12-23T19:00",
+    "2026-12-26T19:00",
+    "2026-12-28T19:00",
+    "2026-12-30T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
    "titulo": "Gala Suite de Danses – Escuela de Ballet de Santiago",
    "tipo": "ballet",
    "genero": "Ballet y danza",
@@ -64,6 +36,21 @@
     "2026-12-22T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/gala-suite-de-danses-escuela-de-ballet/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Cascanueces",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-23T19:00",
+    "2026-12-26T19:00",
+    "2026-12-27T19:00",
+    "2026-12-29T19:00",
+    "2026-12-30T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -212,6 +199,17 @@
    ]
   },
   {
+   "titulo": "Respira Presenta Kuko y Johannes Schuster",
+   "tipo": "musica",
+   "genero": "Techno",
+   "lugar": "Espacio Riesco, Huechuraba",
+   "url": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-01-29"
+   ]
+  },
+  {
    "titulo": "Molly Bloom - Festival Solo Zoco",
    "tipo": "teatro",
    "genero": "Teatro",
@@ -232,6 +230,17 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-01-30"
+   ]
+  },
+  {
+   "titulo": "Pitbull",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/pitbull-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-11"
    ]
   },
   {
@@ -290,6 +299,17 @@
    ]
   },
   {
+   "titulo": "Epica - Rhapsody - The Final Shows",
+   "tipo": "musica",
+   "genero": "Rock",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/epica-rhapsody",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-06"
+   ]
+  },
+  {
    "titulo": "Reflejos de macondo | 2026",
    "tipo": "concierto",
    "genero": "Grandes estrellas",
@@ -335,17 +355,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/joe-vasconcellos-el-despertar-del-sol/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Malcolm Todd - Side Show Lolla 2027",
-   "tipo": "musica",
-   "genero": "Indie Pop",
-   "lugar": "Cúpula Parque O'Higgins, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/malcolm-todd-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-16"
-   ]
   },
   {
    "titulo": "Babymonster - 2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN SANTIAGO",
@@ -451,6 +460,28 @@
     "2027-03-28T17:00"
    ],
    "url": "https://municipal.cl/espectaculos/c3-el-universo-segun-mahler-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Luis Fonsi - Mar Infinito - World Tour",
+   "tipo": "musica",
+   "genero": "Baladas",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/luis-fonsi",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-04-01"
+   ]
+  },
+  {
+   "titulo": "Tristán e Isolda | 2027",
+   "tipo": "opera",
+   "genero": "Ópera",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-04-01T18:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/tristan-e-isolda-2027/",
    "fuente": "Teatro Municipal"
   }
  ]
