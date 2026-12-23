@@ -1,41 +1,18 @@
 {
- "actualizado": "2026-12-22T17:26:41+00:00",
+ "actualizado": "2026-12-23T17:05:04+00:00",
  "eventos": [
-  {
-   "titulo": "El arcoíris y las flores – Escuela de Ballet de Santiago",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-22T17:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/el-arcoiris-y-las-flores-ballet-de-santiago/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Cascanueces | 2026",
    "tipo": "ballet",
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-22T19:00",
     "2026-12-23T19:00",
     "2026-12-26T19:00",
     "2026-12-28T19:00",
     "2026-12-30T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Gala Suite de Danses – Escuela de Ballet de Santiago",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-22T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/gala-suite-de-danses-escuela-de-ballet/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -199,17 +176,6 @@
    ]
   },
   {
-   "titulo": "Respira Presenta Kuko y Johannes Schuster",
-   "tipo": "musica",
-   "genero": "Techno",
-   "lugar": "Espacio Riesco, Huechuraba",
-   "url": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-01-29"
-   ]
-  },
-  {
    "titulo": "Molly Bloom - Festival Solo Zoco",
    "tipo": "teatro",
    "genero": "Teatro",
@@ -274,6 +240,18 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-02-28"
+   ]
+  },
+  {
+   "titulo": "Fuerza Regida",
+   "tipo": "musica",
+   "genero": "Regional Mexicano",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/fuerza-regida",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-28",
+    "2027-03-01"
    ]
   },
   {
@@ -415,6 +393,17 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "LOVE THE 90'S - Espacio Riesco 2027",
+   "tipo": "musica",
+   "genero": "Festival",
+   "lugar": "Espacio Riesco, Huechuraba",
+   "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-21"
+   ]
+  },
+  {
    "titulo": "Ha*Ash - No Me Hablen De Amor Tour",
    "tipo": "musica",
    "genero": "Pop",
@@ -424,17 +413,6 @@
    "fechas": [
     "2027-03-21",
     "2027-03-22"
-   ]
-  },
-  {
-   "titulo": "LOVE THE 90'S - Espacio Riesco 2027",
-   "tipo": "musica",
-   "genero": "Festival",
-   "lugar": "Espacio Riesco, Huechuraba",
-   "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-21"
    ]
   },
   {
@@ -461,6 +439,17 @@
    ],
    "url": "https://municipal.cl/espectaculos/c3-el-universo-segun-mahler-2026/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Louis Tomlinson - How Did We Get Here? Latin America Tour",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/louis-tomlinson-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-31"
+   ]
   },
   {
    "titulo": "Luis Fonsi - Mar Infinito - World Tour",
