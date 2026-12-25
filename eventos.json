@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:05:20+00:00",
+ "actualizado": "2026-12-25T17:07:35+00:00",
  "eventos": [
   {
    "titulo": "Cascanueces | 2026",
@@ -230,17 +230,6 @@
    ]
   },
   {
-   "titulo": "Lp",
-   "tipo": "musica",
-   "genero": "Alternativa",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/lp-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-28"
-   ]
-  },
-  {
    "titulo": "Fuerza Regida",
    "tipo": "musica",
    "genero": "Regional Mexicano",
@@ -250,6 +239,17 @@
    "fechas": [
     "2027-02-28",
     "2027-03-01"
+   ]
+  },
+  {
+   "titulo": "Lp",
+   "tipo": "musica",
+   "genero": "Alternativa",
+   "lugar": "Teatro Caupolicán, Santiago Centro",
+   "url": "https://www.puntoticket.com/lp-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-28"
    ]
   },
   {
@@ -439,14 +439,14 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Louis Tomlinson - How Did We Get Here? Latin America Tour",
+   "titulo": "Pixies",
    "tipo": "musica",
-   "genero": "Pop",
+   "genero": "Rock",
    "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/louis-tomlinson-live-scl-2027",
+   "url": "https://www.puntoticket.com/evento/pixies",
    "fuente": "Puntoticket",
    "fechas": [
-    "2027-03-31"
+    "2027-03-29"
    ]
   },
   {
@@ -466,7 +466,8 @@
    "genero": "Ópera",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2027-04-01T18:00"
+    "2027-04-01T18:00",
+    "2027-04-04T17:00"
    ],
    "url": "https://municipal.cl/espectaculos/tristan-e-isolda-2027/",
    "fuente": "Teatro Municipal"
@@ -480,6 +481,17 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-04-03"
+   ]
+  },
+  {
+   "titulo": "Gondwana y Quique Neira",
+   "tipo": "musica",
+   "genero": "Reggae",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/gondwana-y-quique-neira-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-04-04"
    ]
   }
  ]
