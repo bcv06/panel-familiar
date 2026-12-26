@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:07:35+00:00",
+ "actualizado": "2026-12-26T16:04:44+00:00",
  "eventos": [
   {
    "titulo": "Cascanueces | 2026",
@@ -174,6 +174,17 @@
    ]
   },
   {
+   "titulo": "Respira Presenta Kuko y Johannes Schuster",
+   "tipo": "musica",
+   "genero": "Techno",
+   "lugar": "Espacio Riesco, Huechuraba",
+   "url": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-01-29"
+   ]
+  },
+  {
    "titulo": "Molly Bloom - Festival Solo Zoco",
    "tipo": "teatro",
    "genero": "Teatro",
@@ -208,6 +219,17 @@
    ]
   },
   {
+   "titulo": "El Vallenato que Enamora",
+   "tipo": "musica",
+   "genero": "Vallenato",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/el-vallenato-que-enamora",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-12"
+   ]
+  },
+  {
    "titulo": "Lali + Miranda! - BOM [ BAILAR O MORIR TOUR ]",
    "tipo": "musica",
    "genero": "Pop",
@@ -227,29 +249,6 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-02-23"
-   ]
-  },
-  {
-   "titulo": "Fuerza Regida",
-   "tipo": "musica",
-   "genero": "Regional Mexicano",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/fuerza-regida",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-28",
-    "2027-03-01"
-   ]
-  },
-  {
-   "titulo": "Lp",
-   "tipo": "musica",
-   "genero": "Alternativa",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/lp-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-02-28"
    ]
   },
   {
@@ -437,17 +436,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/c3-el-universo-segun-mahler-2026/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Pixies",
-   "tipo": "musica",
-   "genero": "Rock",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/pixies",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-29"
-   ]
   },
   {
    "titulo": "Luis Fonsi - Mar Infinito - World Tour",
