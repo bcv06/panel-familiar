@@ -1,31 +1,29 @@
 {
- "actualizado": "2026-12-26T16:04:44+00:00",
+ "actualizado": "2026-12-27T16:50:31+00:00",
  "eventos": [
-  {
-   "titulo": "Cascanueces | 2026",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-26T19:00",
-    "2026-12-28T19:00",
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Cascanueces",
    "tipo": "ballet",
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2026-12-26T19:00",
     "2026-12-27T19:00",
     "2026-12-29T19:00",
     "2026-12-30T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Cascanueces | 2026",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-28T19:00",
+    "2026-12-30T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -390,6 +388,17 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "LOVE THE 90'S - Espacio Riesco 2027",
+   "tipo": "musica",
+   "genero": "Festival",
+   "lugar": "Espacio Riesco, Huechuraba",
+   "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-21"
+   ]
+  },
+  {
    "titulo": "Ha*Ash - No Me Hablen De Amor Tour",
    "tipo": "musica",
    "genero": "Pop",
@@ -399,17 +408,6 @@
    "fechas": [
     "2027-03-21",
     "2027-03-22"
-   ]
-  },
-  {
-   "titulo": "LOVE THE 90'S - Espacio Riesco 2027",
-   "tipo": "musica",
-   "genero": "Festival",
-   "lugar": "Espacio Riesco, Huechuraba",
-   "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-21"
    ]
   },
   {
@@ -436,6 +434,17 @@
    ],
    "url": "https://municipal.cl/espectaculos/c3-el-universo-segun-mahler-2026/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Louis Tomlinson - How Did We Get Here? Latin America Tour",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/louis-tomlinson-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-31"
+   ]
   },
   {
    "titulo": "Luis Fonsi - Mar Infinito - World Tour",

@@ -1,11 +1,46 @@
 {
- "actualizado": "2026-12-26T16:02:43.709633+00:00",
+ "actualizado": "2026-12-27T16:48:34.628740+00:00",
  "fuentes": {
   "bbc": [
+   {
+    "t": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+    "l": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-27T15:54:58+00:00"
+   },
+   {
+    "t": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
+    "l": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-27T05:02:38+00:00"
+   },
+   {
+    "t": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+    "l": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-27T09:21:42+00:00"
+   },
+   {
+    "t": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+    "l": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-27T14:12:31+00:00"
+   },
+   {
+    "t": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
+    "l": "https://www.bbc.com/mundo/articles/cm4gn21kpyd9o?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-27T13:01:29+00:00"
+   },
    {
     "t": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
     "l": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
     "d": "2026-12-26T04:59:27+00:00"
+   },
+   {
+    "t": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
+    "l": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-26T17:01:53+00:00"
+   },
+   {
+    "t": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
+    "l": "https://www.bbc.com/mundo/articles/crlyy30n5zyvo?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-27T10:47:53+00:00"
    },
    {
     "t": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
@@ -13,165 +48,135 @@
     "d": "2026-12-26T12:06:51+00:00"
    },
    {
-    "t": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-    "l": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-26T02:22:33+00:00"
-   },
-   {
-    "t": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
-    "l": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-26T00:01:10+00:00"
-   },
-   {
-    "t": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
-    "l": "https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-26T10:25:37+00:00"
-   },
-   {
     "t": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
     "l": "https://www.bbc.com/mundo/articles/ck4gn2epe792o?at_medium=RSS&at_campaign=rss",
     "d": "2026-12-26T12:37:23+00:00"
-   },
-   {
-    "t": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
-    "l": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-25T12:03:36+00:00"
-   },
-   {
-    "t": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
-    "l": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-25T10:10:32+00:00"
-   },
-   {
-    "t": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
-    "l": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-25T12:31:34+00:00"
-   },
-   {
-    "t": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
-    "l": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-25T04:58:43+00:00"
    }
   ],
   "dw": [
    {
-    "t": "Ucrania: un sobreviviente de 102 años recuerda la hambruna de 1933",
-    "l": "https://www.dw.com/es/ucrania-un-sobreviviente-de-102-años-recuerda-la-hambruna-de-1933/a-80272743?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T14:34:00+00:00"
+    "t": "AfD no está solo: ¿cuáles son los partidos de ultraderecha en Europa?",
+    "l": "https://www.dw.com/es/afd-no-está-solo-¿cuáles-son-los-partidos-de-ultraderecha-en-europa/a-80300891?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T16:32:00+00:00"
    },
    {
-    "t": "Ofensiva de Boko Haram en Chad deja al menos 56 soldados muertos",
-    "l": "https://www.dw.com/es/ofensiva-de-boko-haram-en-chad-deja-al-menos-56-soldados-muertos/a-80297890?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T11:56:00+00:00"
+    "t": "DW verifica: una selección de los bulos virales de 2026",
+    "l": "https://www.dw.com/es/dw-verifica-una-selección-de-los-bulos-virales-de-2026/a-80289942?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T15:48:00+00:00"
    },
    {
-    "t": "Así era viajar por Alemania en 1828: Goethe atravesó 40 fronteras",
-    "l": "https://www.dw.com/es/así-era-viajar-por-alemania-en-1828-goethe-atravesó-40-fronteras/a-80265201?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T11:23:00+00:00"
+    "t": "Ucrania confirma uso de misil FP-7 en ataque a fábrica rusa",
+    "l": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T14:37:00+00:00"
    },
    {
-    "t": "Ejército de Sudán denuncia ataque de fuerzas rebeldes desde Etiopía",
-    "l": "https://www.dw.com/es/ejército-de-sudán-denuncia-ataque-de-fuerzas-rebeldes-desde-etiopía/a-80297684?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T10:23:00+00:00"
+    "t": "Presidente libanés denuncia “escalada peligrosa” tras ataque israelí",
+    "l": "https://www.dw.com/es/presidente-libanés-denuncia-escalada-peligrosa-tras-ataque-israelí/a-80300740?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T11:57:00+00:00"
    },
    {
-    "t": "Matrimonio igualitario: activistas japoneses esperan un cambio",
-    "l": "https://www.dw.com/es/matrimonio-igualitario-activistas-japoneses-esperan-un-cambio/a-80296501?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T09:25:00+00:00"
+    "t": "Indonesia desmiente que vaya a recibir sistema antimisiles de Turquía",
+    "l": "https://www.dw.com/es/indonesia-desmiente-que-vaya-a-recibir-sistema-antimisiles-de-turquía/a-80300697?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T10:52:00+00:00"
    },
    {
-    "t": "Ataques rusos dejan cuatro muertos y 20 heridos en Ucrania",
-    "l": "https://www.dw.com/es/ataques-rusos-dejan-cuatro-muertos-y-20-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T08:52:00+00:00"
+    "t": "Irán: las víctimas de las protestas siguen sin justicia",
+    "l": "https://www.dw.com/es/irán-las-víctimas-de-las-protestas-siguen-sin-justicia/a-80299264?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T09:44:00+00:00"
    },
    {
-    "t": "El líder militar de Birmania visitará China en busca de legitimación",
-    "l": "https://www.dw.com/es/el-líder-militar-de-birmania-visitará-china-en-busca-de-legitimación/a-80296997?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T05:55:00+00:00"
+    "t": "Fiscalía polaca confirma caída de dron ruso en el sureste del país",
+    "l": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T09:15:00+00:00"
    },
    {
-    "t": "China prevé \"caos\" si Trump firma la ley de restricción de chips",
-    "l": "https://www.dw.com/es/china-prevé-caos-si-trump-firma-la-ley-de-restricción-de-chips/a-80296674?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T04:03:00+00:00"
+    "t": "Hezbolá confirma muerte de un alto comandante en un ataque israelí",
+    "l": "https://www.dw.com/es/hezbolá-confirma-muerte-de-un-alto-comandante-en-un-ataque-israelí/a-80299562?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T04:57:00+00:00"
    },
    {
-    "t": "Grupo armado iraquí proiraní reivindica ataque contra Kuwait",
-    "l": "https://www.dw.com/es/grupo-armado-iraquí-proiraní-reivindica-ataque-contra-kuwait/a-80296627?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T01:55:00+00:00"
+    "t": "Polonia afirma que un posible dron ruso se estrelló en su territorio",
+    "l": "https://www.dw.com/es/polonia-afirma-que-un-posible-dron-ruso-se-estrelló-en-su-territorio/a-80299516?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T01:39:00+00:00"
    },
    {
-    "t": "Explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
-    "l": "https://www.dw.com/es/explosiones-en-ucrania-tras-fin-de-la-tregua-por-navidad-con-rusia/a-80296570?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-26T00:21:00+00:00"
+    "t": "Vuelos suspendidos en Beirut tras bloqueos de vías por Hezbolá",
+    "l": "https://www.dw.com/es/vuelos-suspendidos-en-beirut-tras-bloqueos-de-vías-por-hezbolá/a-80299513?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-27T01:09:00+00:00"
    }
   ],
   "f24": [
    {
-    "t": "Sube la tensión en Bangladesh, mientras los seguidores de Sheikh Hasina esperan su regreso en las calles",
-    "l": "https://www.france24.com/es/asia-pac%C3%ADfico/20261226-sube-la-tensi%C3%B3n-en-bangladesh-mientras-los-seguidores-de-sheikh-hasina-esperan-su-regreso-en-las-calles",
-    "d": "2026-12-26T15:20:52+00:00"
+    "t": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
+    "l": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
+    "d": "2026-12-27T16:35:33+00:00"
    },
    {
-    "t": "Un buque de guerra de EE. UU. es avistado frente a las costas de Cuba en medio de la presión de Washington",
-    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
-    "d": "2026-12-26T14:25:43+00:00"
+    "t": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
+    "l": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
+    "d": "2026-12-27T16:30:31+00:00"
    },
    {
-    "t": "Tragedias y emergencias: así golpea El Niño a los países de Suramérica",
-    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-tragedias-y-emergencias-as%C3%AD-golpea-el-ni%C3%B1o-a-los-pa%C3%ADses-de-suram%C3%A9rica",
-    "d": "2026-12-26T13:48:38+00:00"
+    "t": "Serbia va a las urnas con candidato de la Lista de Estudiantes como favorito",
+    "l": "https://www.france24.com/es/video/20261227-serbia-va-a-las-urnas-con-candidato-de-la-lista-de-estudiantes-como-favorito",
+    "d": "2026-12-27T16:23:32+00:00"
    },
    {
-    "t": "Tragedias y emergencias: así golpea El Niño a los países de Suramérica",
-    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-tragedias-y-emergencias-as%C3%AD-golpea-el-ni%C3%B1o-a-los-pa%C3%ADses-de-suram%C3%A9rica",
-    "d": "2026-12-26T13:31:32+00:00"
+    "t": "Israel retoma ataques contra Líbano y mata a jefe del Estado Mayor de Hezbolá",
+    "l": "https://www.france24.com/es/video/20261227-israel-retoma-ataques-contra-l%C3%ADbano-y-mata-a-jefe-del-estado-mayor-de-hezbol%C3%A1",
+    "d": "2026-12-27T16:17:41+00:00"
    },
    {
-    "t": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-    "l": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
-    "d": "2026-12-26T03:05:15+00:00"
+    "t": "Israel mata a un comandante militar de Hezbolá en un ataque en Líbano y Beirut denuncia una escalada",
+    "l": "https://www.france24.com/es/medio-oriente/20261227-israel-mata-a-un-comandante-militar-de-hezbol%C3%A1-en-un-ataque-en-l%C3%ADbano-y-beirut-denuncia-una-escalada",
+    "d": "2026-12-27T15:02:49+00:00"
    },
    {
-    "t": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
-    "l": "https://www.france24.com/es/video/20261226-ataques-a%C3%A9reos-israel%C3%ADes-en-gaza-golpean-edificios-residenciales-en-tres-localidades",
-    "d": "2026-12-26T01:34:51+00:00"
+    "t": "En directo: EE. UU. despliega una veintena de aviones cisterna en Florida en medio de la tensión con Cuba",
+    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba",
+    "d": "2026-12-27T14:45:37+00:00"
    },
    {
-    "t": "Israel bombardea y devasta tres puntos de Gaza después de ordenar la evacuación de los residentes",
-    "l": "https://www.france24.com/es/medio-oriente/20261226-israel-bombardea-y-devasta-tres-puntos-de-gaza-despu%C3%A9s-de-ordenar-la-evacuaci%C3%B3n-de-los-residentes",
-    "d": "2026-12-26T01:11:14+00:00"
+    "t": "Netanyahu llama a mantener las protestas contra el Gobierno israelí, que promete tolerancia cero ante la violencia",
+    "l": "https://www.france24.com/es/medio-oriente/20261227-netanyahu-llama-a-mantener-las-protestas-contra-el-gobierno-israel%C3%AD-que-promete-tolerancia-cero-ante-la-violencia",
+    "d": "2026-12-27T14:37:08+00:00"
    },
    {
-    "t": "Tormenta en EE. UU. deja cientos de vuelos afectados y miles de hogares sin luz en plena Navidad",
-    "l": "https://www.france24.com/es/video/20261226-tormenta-en-ee-uu-deja-cientos-de-vuelos-afectados-y-miles-de-hogares-sin-luz-en-plena-navidad",
-    "d": "2026-12-26T00:27:51+00:00"
+    "t": "Netanyahu llama a mantener las protestas contra el Gobierno israelí, que promete tolerancia cero ante la violencia",
+    "l": "https://www.france24.com/es/medio-oriente/20261227-netanyahu-llama-a-mantener-las-protestas-contra-el-gobierno-israel%C3%AD-que-promete-tolerancia-cero-ante-la-violencia",
+    "d": "2026-12-27T14:29:02+00:00"
    },
    {
-    "t": "Informe desde Asunción: Río Paraguay alcanza récord histórico por estragos de El Niño",
-    "l": "https://www.france24.com/es/video/20261226-informe-desde-asunci%C3%B3n-r%C3%ADo-paraguay-alcanza-r%C3%A9cord-hist%C3%B3rico-por-estragos-de-el-ni%C3%B1o",
-    "d": "2026-12-26T00:27:03+00:00"
+    "t": "Serbia celebra elecciones presidenciales en medio de una transición política y con baja participación",
+    "l": "https://www.france24.com/es/europa/20261227-serbia-celebra-elecciones-presidenciales-en-medio-de-una-transici%C3%B3n-pol%C3%ADtica-y-con-baja-participaci%C3%B3n",
+    "d": "2026-12-27T13:32:03+00:00"
    },
    {
-    "t": "Perú: letal alud deja ya más de 70 muertos, otros derrumbes mantienen varados a cientos de personas",
-    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
-    "d": "2026-12-26T00:26:46+00:00"
+    "t": "Serbia celebra elecciones presidenciales en medio de una transición política y con baja participación",
+    "l": "https://www.france24.com/es/europa/20261227-serbia-celebra-elecciones-presidenciales-en-medio-de-una-transici%C3%B3n-pol%C3%ADtica-y-con-baja-participaci%C3%B3n",
+    "d": "2026-12-27T13:21:57+00:00"
    }
   ],
   "pais": [
    {
-    "t": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
-    "l": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
-    "d": "2026-12-26T03:43:53+00:00"
+    "t": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+    "l": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+    "d": "2026-12-26T22:39:30+00:00"
    },
    {
-    "t": "Arabia Saudí sufre la mayor sacudida económica en un lustro por Ormuz y los ataques hutíes",
-    "l": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
-    "d": "2026-12-26T04:30:00+00:00"
+    "t": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+    "l": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+    "d": "2026-12-26T20:44:31+00:00"
    },
    {
-    "t": "De la A de Abascal a la Z de Zuckerberg, diccionario de la ola populista que recorre el mundo",
-    "l": "https://elpais.com/internacional/2026-12-26/de-la-a-de-abascal-a-la-z-de-zuckerberg-diccionario-de-la-ola-populista-que-recorre-el-mundo.html",
-    "d": "2026-12-26T15:36:35+00:00"
+    "t": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
+    "l": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
+    "d": "2026-12-27T04:45:01+00:00"
+   },
+   {
+    "t": "Israel pugna por cambiar de rumbo",
+    "l": "https://elpais.com/internacional/2026-12-27/israel-pugna-por-cambiar-de-rumbo.html",
+    "d": "2026-12-27T07:37:38+00:00"
    },
    {
     "t": "Delirio trumpista en Doral, naufragio en Washington",
@@ -194,19 +199,14 @@
     "d": "2026-12-13T04:30:01+00:00"
    },
    {
-    "t": "Poco pueden esperar de Eisenkot los palestinos",
-    "l": "https://elpais.com/internacional/2026-12-12/que-le-espera-a-palestina-con-el-nuevo-gobierno-israeli.html",
-    "d": "2026-12-12T04:40:00+00:00"
+    "t": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
+    "l": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
+    "d": "2026-12-27T04:45:01+00:00"
    },
    {
-    "t": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
-    "l": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
-    "d": "2026-12-26T15:07:36+00:00"
-   },
-   {
-    "t": "Rumania, a la caza de los drones rusos en sus aguas y en su cielo",
-    "l": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
-    "d": "2026-12-26T04:30:00+00:00"
+    "t": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
+    "l": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
+    "d": "2026-12-27T04:45:01+00:00"
    }
   ]
  }
