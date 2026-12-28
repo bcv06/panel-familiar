@@ -1,19 +1,6 @@
 {
- "actualizado": "2026-12-27T16:50:31+00:00",
+ "actualizado": "2026-12-28T20:40:22+00:00",
  "eventos": [
-  {
-   "titulo": "Cascanueces",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-27T19:00",
-    "2026-12-29T19:00",
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Cascanueces | 2026",
    "tipo": "ballet",
@@ -35,6 +22,18 @@
     "2026-12-29T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/gala-colores-de-espana-escuela-de-ballet-del-municipal-de-santiago/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Cascanueces",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-29T19:00",
+    "2026-12-30T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -124,17 +123,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/la-novicia-rebelde-2027/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Noche de Cumbión - Con Chico Trujillo",
-   "tipo": "musica",
-   "genero": "Cumbia",
-   "lugar": "Teatro Caupolicán, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/noche-de-cumbion-teatro-caupolican-ene-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-01-15"
-   ]
   },
   {
    "titulo": "Las Cosas Extraordinarias - Festival Solo Zoco",
@@ -388,17 +376,6 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "LOVE THE 90'S - Espacio Riesco 2027",
-   "tipo": "musica",
-   "genero": "Festival",
-   "lugar": "Espacio Riesco, Huechuraba",
-   "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-21"
-   ]
-  },
-  {
    "titulo": "Ha*Ash - No Me Hablen De Amor Tour",
    "tipo": "musica",
    "genero": "Pop",
@@ -408,6 +385,17 @@
    "fechas": [
     "2027-03-21",
     "2027-03-22"
+   ]
+  },
+  {
+   "titulo": "LOVE THE 90'S - Espacio Riesco 2027",
+   "tipo": "musica",
+   "genero": "Festival",
+   "lugar": "Espacio Riesco, Huechuraba",
+   "url": "https://www.puntoticket.com/love-the-90s-espacio-riesco-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-21"
    ]
   },
   {
@@ -436,17 +424,6 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Louis Tomlinson - How Did We Get Here? Latin America Tour",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/louis-tomlinson-live-scl-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-31"
-   ]
-  },
-  {
    "titulo": "Luis Fonsi - Mar Infinito - World Tour",
    "tipo": "musica",
    "genero": "Baladas",
@@ -464,7 +441,8 @@
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
     "2027-04-01T18:00",
-    "2027-04-04T17:00"
+    "2027-04-04T17:00",
+    "2027-04-07T18:00"
    ],
    "url": "https://municipal.cl/espectaculos/tristan-e-isolda-2027/",
    "fuente": "Teatro Municipal"
