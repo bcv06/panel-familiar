@@ -1,21 +1,36 @@
 {
- "actualizado": "2026-12-28T20:38:01.797814+00:00",
+ "actualizado": "2026-12-29T17:44:34.406413+00:00",
  "fuentes": {
   "bbc": [
    {
-    "t": "Trump acusa a Cuba de tener un programa encubierto de armas y Díaz-Canel lo califica como un \"pretexto calumnioso y falso\"",
-    "l": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
-    "d": null
+    "t": "3 posibles respuestas de Cuba al ataque de EE.UU.",
+    "l": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-29T10:57:18+00:00"
    },
    {
-    "t": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
-    "l": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-28T11:31:27+00:00"
+    "t": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
+    "l": "https://www.bbc.com/mundo/articles/cmd99274dw1go?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-29T16:46:53+00:00"
    },
    {
-    "t": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
-    "l": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-28T14:04:28+00:00"
+    "t": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
+    "l": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-29T13:11:33+00:00"
+   },
+   {
+    "t": "3 de los momentos más tensos de la turbulenta relación entre Cuba y EE.UU.",
+    "l": "https://www.bbc.com/mundo/articles/cm3vvwz6v4wpo?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-29T17:35:22+00:00"
+   },
+   {
+    "t": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
+    "l": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-28T22:58:02+00:00"
+   },
+   {
+    "t": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
+    "l": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-29T11:57:50+00:00"
    },
    {
     "t": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
@@ -23,155 +38,140 @@
     "d": "2026-12-28T18:14:21+00:00"
    },
    {
-    "t": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
-    "l": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-28T15:40:58+00:00"
-   },
-   {
     "t": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra  Cuba",
     "l": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
     "d": "2026-12-28T13:52:53+00:00"
    },
    {
-    "t": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
-    "l": "https://www.bbc.com/mundo/articles/cmdxxn7lp7wno?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-28T11:45:45+00:00"
+    "t": "Cuba rompe relaciones con EE.UU. tras el ataque y Díaz-Canel dice que quieren \"exterminar\" al pueblo cubano",
+    "l": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-28T14:04:28+00:00"
    },
    {
-    "t": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
-    "l": "https://www.bbc.com/mundo/articles/cqvggez55kj3o?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-28T09:18:12+00:00"
-   },
-   {
-    "t": "\"Llegaron los Estados Unidos (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
-    "l": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-28T20:20:43+00:00"
-   },
-   {
-    "t": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar contra la isla",
-    "l": "https://www.bbc.com/mundo/watch/cv988380jre2o?at_medium=RSS&at_campaign=rss",
-    "d": "2026-12-28T20:34:59+00:00"
+    "t": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
+    "l": "https://www.bbc.com/mundo/articles/cmj667eg620wo?at_medium=RSS&at_campaign=rss",
+    "d": "2026-12-29T01:47:01+00:00"
    }
   ],
   "dw": [
    {
-    "t": "El balance de palestinos muertos en la guerra en Gaza sube a 75.000",
-    "l": "https://www.dw.com/es/el-balance-de-palestinos-muertos-en-la-guerra-en-gaza-sube-a-75-000/a-80309734?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T19:14:00+00:00"
+    "t": "DW verifica: circulan videos engañosos sobre el ataque a Cuba",
+    "l": "https://www.dw.com/es/dw-verifica-circulan-videos-engañosos-sobre-el-ataque-a-cuba/a-80316371?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T17:37:00+00:00"
    },
    {
-    "t": "Berlín pone en duda la legalidad del ataque de Trump contra Cuba",
-    "l": "https://www.dw.com/es/berlín-pone-en-duda-la-legalidad-del-ataque-de-trump-contra-cuba/a-80309521?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T18:18:00+00:00"
+    "t": "Donald Trump anuncia nuevo intercambio de prisioneros en Ucrania",
+    "l": "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T16:34:00+00:00"
    },
    {
-    "t": "Putin promete que no se repetirá un incidente como el de Finlandia",
-    "l": "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T17:44:00+00:00"
+    "t": "España: Alberto Núñez Feijóo recibe el encargo de formar gobierno",
+    "l": "https://www.dw.com/es/españa-alberto-núñez-feijóo-recibe-el-encargo-de-formar-gobierno/a-80316509?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T16:15:00+00:00"
    },
    {
-    "t": "Las exportaciones de armas terminan 2026 en nivel récord en Alemania",
-    "l": "https://www.dw.com/es/las-exportaciones-de-armas-terminan-2026-en-nivel-récord-en-alemania/a-80309506?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T16:28:00+00:00"
+    "t": "Francia: el mito del presidente todopoderoso",
+    "l": "https://www.dw.com/es/francia-el-mito-del-presidente-todopoderoso/a-80314131?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T14:15:00+00:00"
    },
    {
-    "t": "Un vehículo atropella a peatones en China y deja varios heridos",
-    "l": "https://www.dw.com/es/un-vehículo-atropella-a-peatones-en-china-y-deja-varios-heridos/a-80307750?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T14:46:00+00:00"
+    "t": "Zelenski advierte que Rusia prepara nuevos ataques masivos a Kiev",
+    "l": "https://www.dw.com/es/zelenski-advierte-que-rusia-prepara-nuevos-ataques-masivos-a-kiev/a-80314127?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T13:19:00+00:00"
    },
    {
-    "t": "Al menos cuatro muertos en Ucrania en ataque nocturno ruso",
-    "l": "https://www.dw.com/es/al-menos-cuatro-muertos-en-ucrania-en-ataque-nocturno-ruso/a-80307268?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T13:50:00+00:00"
+    "t": "El ataque de Trump a Cuba desata temores sobre el futuro de Taiwán",
+    "l": "https://www.dw.com/es/el-ataque-de-trump-a-cuba-desata-temores-sobre-el-futuro-de-taiwán/a-80312844?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T11:35:00+00:00"
    },
    {
-    "t": "Serbia da un vuelco: el candidato estudiantil arrasa en las urnas",
-    "l": "https://www.dw.com/es/serbia-da-un-vuelco-el-candidato-estudiantil-arrasa-en-las-urnas/a-80303225?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T13:46:00+00:00"
+    "t": "Trump, bajo presión en EE. UU. por su ofensiva militar contra Cuba",
+    "l": "https://www.dw.com/es/trump-bajo-presión-en-ee-uu-por-su-ofensiva-militar-contra-cuba/a-80312351?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T10:32:00+00:00"
    },
    {
-    "t": "Derrumbe de edificio deja un muerto y varios desaparecidos en Alemania",
-    "l": "https://www.dw.com/es/derrumbe-de-edificio-deja-un-muerto-y-varios-desaparecidos-en-alemania/a-80306765?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T12:58:00+00:00"
+    "t": "La UE evita condenar el ataque de EE. UU. a Cuba y pide moderación",
+    "l": "https://www.dw.com/es/la-ue-evita-condenar-el-ataque-de-ee-uu-a-cuba-y-pide-moderación/a-80312058?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T10:09:00+00:00"
    },
    {
-    "t": "Nueva York emite alerta de viaje para el lunes por segunda tormenta",
-    "l": "https://www.dw.com/es/nueva-york-emite-alerta-de-viaje-para-el-lunes-por-segunda-tormenta/a-80302571?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T04:36:00+00:00"
+    "t": "Derrumbe en Leverkusen: contrarreloj para hallar supervivientes",
+    "l": "https://www.dw.com/es/derrumbe-en-leverkusen-contrarreloj-para-hallar-supervivientes/a-80311517?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T07:42:00+00:00"
    },
    {
-    "t": "Japón ejecuta al autor de una de las mayores matanzas en el país",
-    "l": "https://www.dw.com/es/japón-ejecuta-al-autor-de-una-de-las-mayores-matanzas-en-el-país/a-80302570?maca=spa-rss-sp-all-1122-rdf",
-    "d": "2026-12-28T04:29:00+00:00"
+    "t": "Al menos tres muertos por tormenta invernal en la costa este de EE.UU.",
+    "l": "https://www.dw.com/es/al-menos-tres-muertos-por-tormenta-invernal-en-la-costa-este-de-ee-uu/a-80311445?maca=spa-rss-sp-all-1122-rdf",
+    "d": "2026-12-29T06:02:00+00:00"
    }
   ],
   "f24": [
    {
-    "t": "Finlandia asegura que Putin admitió la \"gravedad\" del caso del misil ruso derribado en territorio finlandés",
-    "l": "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s",
-    "d": "2026-12-28T20:09:14+00:00"
+    "t": "Cuba ante el Consejo de Seguridad de la ONU: \"No renunciaremos a defendernos al precio de cualquier sacrificio\"",
+    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-en-directo-china-pide-a-ee-uu-cesar-sus-operaciones-militares-contra-cuba-y-advierte-del-riesgo-para-la-paz-regional",
+    "d": "2026-12-29T17:30:46+00:00"
    },
    {
-    "t": "Ucrania: la música techno como forma de resistencia ante la guerra",
-    "l": "https://www.france24.com/es/programas/reporteros/20261228-ucrania-la-m%C3%BAsica-techno-como-forma-de-resistencia-ante-la-guerra",
-    "d": "2026-12-28T19:25:11+00:00"
+    "t": "Tras las acusaciones de Trump, ¿qué armas tenía Cuba y qué amenaza representaban para EE. UU.?",
+    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-tras-las-acusaciones-de-trump-qu%C3%A9-armas-ten%C3%ADa-cuba-y-qu%C3%A9-amenaza-representaban-para-ee-uu",
+    "d": "2026-12-29T16:43:25+00:00"
    },
    {
-    "t": "Las grandes noticias que marcaron al mundo en 2026",
-    "l": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261228-las-grandes-noticias-que-marcaron-al-mundo-en-2026",
-    "d": "2026-12-28T18:38:10+00:00"
+    "t": "En directo: comienza la reunión de emergencia del Consejo de Seguridad de la ONU por el ataque de EE. UU. contra Cuba",
+    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-en-directo-china-pide-a-ee-uu-cesar-sus-operaciones-militares-contra-cuba-y-advierte-del-riesgo-para-la-paz-regional",
+    "d": "2026-12-29T15:13:12+00:00"
    },
    {
-    "t": "Paraguay: las inundaciones obligan a muchos habitantes a evacuar Asunción",
-    "l": "https://www.france24.com/es/video/20261228-paraguay-las-inundaciones-obligan-a-muchos-habitantes-a-evacuar-asunci%C3%B3n",
-    "d": "2026-12-28T18:37:26+00:00"
+    "t": "En directo | Cuba ante el Consejo de Seguridad de la ONU: \"No renunciaremos a defendernos al precio de cualquier sacrificio\"",
+    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-en-directo-china-pide-a-ee-uu-cesar-sus-operaciones-militares-contra-cuba-y-advierte-del-riesgo-para-la-paz-regional",
+    "d": "2026-12-29T13:42:42+00:00"
    },
    {
-    "t": "Ataque de EE. UU. contra Cuba: Rusia y China condenan la ofensiva y dividen posturas en América Latina y Europa",
-    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-ataque-de-ee-uu-contra-cuba-rusia-y-china-condenan-la-ofensiva-y-dividen-posturas-en-am%C3%A9rica-latina-y-europa",
-    "d": "2026-12-28T16:55:33+00:00"
+    "t": "Pedro Velázquez: \"EE. UU. hizo una jugada para demostrar que tiene poder sobre Cuba\"",
+    "l": "https://www.france24.com/es/video/20261229-pedro-vel%C3%A1zquez-ee-uu-hizo-una-jugada-para-demostrar-que-tiene-poder-sobre-cuba",
+    "d": "2026-12-29T02:36:39+00:00"
    },
    {
-    "t": "Trump defiende el \"ataque de precisión\" contra Cuba y asegura que la isla representaba una \"amenaza\"",
-    "l": "https://www.france24.com/es/video/20261228-trump-sobre-cuba-no-permitir%C3%A9-que-nos-pongan-en-peligro",
-    "d": "2026-12-28T16:08:31+00:00"
+    "t": "El ataque de Trump: así fue la primera ofensiva militar en suelo cubano en más de 60 años",
+    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-el-ataque-de-trump-as%C3%AD-fue-la-primera-ofensiva-militar-en-suelo-cubano-en-m%C3%A1s-de-60-a%C3%B1os",
+    "d": "2026-12-29T01:45:20+00:00"
    },
    {
-    "t": "Trump afirma que no cree que sean necesarias nuevas acciones militares contra Cuba",
-    "l": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
-    "d": "2026-12-28T15:09:14+00:00"
+    "t": "'El fin de la revolución no garantiza una Cuba libre, puede ser controlada por EE. UU.': Ted Henken",
+    "l": "https://www.france24.com/es/video/20261229-el-fin-de-la-revoluci%C3%B3n-no-garantiza-una-cuba-libre-puede-ser-controlada-por-ee-uu-ted-henken",
+    "d": "2026-12-29T01:26:36+00:00"
    },
    {
-    "t": "El canciller cubano Bruno Rodríguez anuncia la ruptura de relaciones diplomáticas con EE. UU.",
-    "l": "https://www.france24.com/es/video/20261228-el-canciller-cubano-bruno-rodr%C3%ADguez-anuncia-la-ruptura-de-relaciones-diplom%C3%A1ticas-con-ee-uu",
-    "d": "2026-12-28T15:06:28+00:00"
+    "t": "Cubanos en Miami celebran el ataque de Estados Unidos contra Cuba",
+    "l": "https://www.france24.com/es/video/20261229-cubanos-en-miami-celebran-el-ataque-de-estados-unidos-contra-cuba",
+    "d": "2026-12-29T01:26:14+00:00"
    },
    {
-    "t": "Orlando J. Pérez: \"EE. UU. envió el mensaje a Cuba: puede atacar\"",
-    "l": "https://www.france24.com/es/video/20261228-orlando-j-p%C3%A9rez-ee-uu-envi%C3%B3-el-mensaje-a-cuba-puede-atacar",
-    "d": "2026-12-28T15:05:49+00:00"
+    "t": "Camilo González: \"Cuba esperaba al 3 de enero para rebajar las tensiones con Trump\"",
+    "l": "https://www.france24.com/es/video/20261229-camilo-gonz%C3%A1lez-cuba-esperaba-al-3-de-enero-para-rebajar-las-tensiones-con-trump",
+    "d": "2026-12-29T01:25:57+00:00"
    },
    {
-    "t": "La Habana regresa a la calma tras las explosiones de la madrugada",
-    "l": "https://www.france24.com/es/video/20261228-la-habana-regresa-a-la-calma-tras-las-explosiones-de-la-madrugada",
-    "d": "2026-12-28T15:04:44+00:00"
+    "t": "Informe desde Rock Hill: así reacciona el Congreso de Estados Unidos al ataque contra Cuba",
+    "l": "https://www.france24.com/es/video/20261229-informe-desde-rock-hill-as%C3%AD-reacciona-el-congreso-de-estados-unidos-al-ataque-contra-cuba",
+    "d": "2026-12-29T01:25:47+00:00"
    }
   ],
   "pais": [
    {
-    "t": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
-    "l": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
-    "d": "2026-12-28T15:51:10+00:00"
+    "t": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
+    "l": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html",
+    "d": "2026-12-29T04:30:00+00:00"
    },
    {
-    "t": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
-    "l": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
-    "d": "2026-12-28T20:30:59+00:00"
+    "t": "¿Un golpe limitado o un anticipo de una intervención más dura? Qué sigue tras el ataque de Trump a Cuba",
+    "l": "https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html",
+    "d": "2026-12-29T04:30:00+00:00"
    },
    {
-    "t": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
-    "l": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
-    "d": "2026-12-28T16:05:51+00:00"
+    "t": "Del “no iniciaré guerras” a bombardear países en tres continentes: el giro militar de Trump",
+    "l": "https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html",
+    "d": "2026-12-29T04:30:01+00:00"
    },
    {
     "t": "Cuba y la ley del más fuerte",
@@ -199,14 +199,14 @@
     "d": "2026-12-16T14:18:25+00:00"
    },
    {
-    "t": "Cuba rompe relaciones con Estados Unidos tras el ataque militar en La Habana",
-    "l": "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html",
-    "d": "2026-12-28T14:13:50+00:00"
+    "t": "La Unión Europea expresa su “preocupación” por el ataque a Cuba pero evita el choque con Trump",
+    "l": "https://elpais.com/internacional/2026-12-29/la-union-europea-expresa-su-preocupacion-por-el-ataque-a-cuba-pero-evita-el-choque-con-trump.html",
+    "d": "2026-12-29T08:52:12+00:00"
    },
    {
-    "t": "Análisis del arsenal por el que Estados Unidos ha atacado a Cuba: un dron naval de gran eslora y un puñado de aparatos no tripulados de bajo coste",
-    "l": "https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html",
-    "d": "2026-12-28T13:42:57+00:00"
+    "t": "¿Cuba amenaza la seguridad de Estados Unidos? Cómo Trump ha ido fabricando el pretexto para un ataque militar a la isla",
+    "l": "https://elpais.com/america/2026-12-29/cuba-amenaza-la-seguridad-de-estados-unidos-como-trump-ha-ido-fabricando-el-pretexto-para-un-ataque-militar-a-la-isla.html",
+    "d": "2026-12-29T04:30:00+00:00"
    }
   ]
  }

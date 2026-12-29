@@ -1,18 +1,6 @@
 {
- "actualizado": "2026-12-28T20:40:22+00:00",
+ "actualizado": "2026-12-29T17:46:45+00:00",
  "eventos": [
-  {
-   "titulo": "Cascanueces | 2026",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-28T19:00",
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Ballet «Colores de España»",
    "tipo": "ballet",
@@ -34,6 +22,17 @@
     "2026-12-30T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Cascanueces | 2026",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-30T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -422,6 +421,28 @@
    ],
    "url": "https://municipal.cl/espectaculos/c3-el-universo-segun-mahler-2026/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Pixies",
+   "tipo": "musica",
+   "genero": "Rock",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/pixies",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-29"
+   ]
+  },
+  {
+   "titulo": "Louis Tomlinson - How Did We Get Here? Latin America Tour",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/louis-tomlinson-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-31"
+   ]
   },
   {
    "titulo": "Luis Fonsi - Mar Infinito - World Tour",
