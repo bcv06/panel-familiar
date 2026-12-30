@@ -1,29 +1,6 @@
 {
- "actualizado": "2026-12-29T17:46:45+00:00",
+ "actualizado": "2026-12-30T17:30:00+00:00",
  "eventos": [
-  {
-   "titulo": "Ballet «Colores de España»",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-29T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/gala-colores-de-espana-escuela-de-ballet-del-municipal-de-santiago/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Cascanueces",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-29T19:00",
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
-   "fuente": "Teatro Municipal"
-  },
   {
    "titulo": "Cascanueces | 2026",
    "tipo": "ballet",
@@ -33,6 +10,17 @@
     "2026-12-30T19:00"
    ],
    "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Cascanueces",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2026-12-30T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
    "fuente": "Teatro Municipal"
   },
   {
@@ -237,6 +225,18 @@
    ]
   },
   {
+   "titulo": "Fuerza Regida",
+   "tipo": "musica",
+   "genero": "Regional Mexicano",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/fuerza-regida",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-02-28",
+    "2027-03-01"
+   ]
+  },
+  {
    "titulo": "Sin Bandera - Escenas Tour 2027",
    "tipo": "musica",
    "genero": "Romántico",
@@ -423,17 +423,6 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Pixies",
-   "tipo": "musica",
-   "genero": "Rock",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/evento/pixies",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-29"
-   ]
-  },
-  {
    "titulo": "Louis Tomlinson - How Did We Get Here? Latin America Tour",
    "tipo": "musica",
    "genero": "Pop",
@@ -489,6 +478,17 @@
    "fechas": [
     "2027-04-04"
    ]
+  },
+  {
+   "titulo": "Experiencia Sub30 | Ballet «Romeo y Julieta»",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-04-09T18:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/experiencia-sub30-ballet-romeo-y-julieta/",
+   "fuente": "Teatro Municipal"
   }
  ]
 }
