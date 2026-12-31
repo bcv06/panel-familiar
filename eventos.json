@@ -1,27 +1,16 @@
 {
- "actualizado": "2026-12-30T17:30:00+00:00",
+ "actualizado": "2026-12-31T17:45:33+00:00",
  "eventos": [
   {
-   "titulo": "Cascanueces | 2026",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
+   "titulo": "La Floripondio + Hesse Kassel",
+   "tipo": "musica",
+   "genero": "Rock",
+   "lugar": "Teatro Coliseo, Santiago Centro",
+   "url": "https://www.puntoticket.com/lafloripondio-hessekassel",
+   "fuente": "Puntoticket",
    "fechas": [
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/cascanueces-2026/",
-   "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Cascanueces",
-   "tipo": "ballet",
-   "genero": "Ballet y danza",
-   "lugar": "Teatro Municipal de Santiago",
-   "fechas": [
-    "2026-12-30T19:00"
-   ],
-   "url": "https://municipal.cl/espectaculos/ballet-cascanueces-2025/",
-   "fuente": "Teatro Municipal"
+    "2027-01-02"
+   ]
   },
   {
    "titulo": "Cascanueces | Enero 2024",
@@ -38,6 +27,19 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Prima Facie - Festival Solo Zoco",
+   "tipo": "teatro",
+   "genero": "Teatro",
+   "lugar": "Teatro Zoco, Lo Barnechea",
+   "url": "https://www.puntoticket.com/evento/prima-facie-teatro-zoco-ene-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-01-07",
+    "2027-01-08",
+    "2027-01-09"
+   ]
+  },
+  {
    "titulo": "Teatro Biobío – Cascanueces / Concepción",
    "tipo": "ballet",
    "genero": "Ballet y danza",
@@ -48,18 +50,6 @@
    ],
    "url": "https://municipal.cl/espectaculos/teatro-biobio-cascanueces-concepcion/",
    "fuente": "Teatro Municipal"
-  },
-  {
-   "titulo": "Prima Facie - Festival Solo Zoco",
-   "tipo": "teatro",
-   "genero": "Teatro",
-   "lugar": "Teatro Zoco, Lo Barnechea",
-   "url": "https://www.puntoticket.com/evento/prima-facie-teatro-zoco-ene-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-01-08",
-    "2027-01-09"
-   ]
   },
   {
    "titulo": "El lago de los cisnes | 2026",
@@ -144,17 +134,6 @@
    "fuente": "Puntoticket",
    "fechas": [
     "2027-01-27"
-   ]
-  },
-  {
-   "titulo": "Respira Presenta Kuko y Johannes Schuster",
-   "tipo": "musica",
-   "genero": "Techno",
-   "lugar": "Espacio Riesco, Huechuraba",
-   "url": "https://www.puntoticket.com/respirapresenta-kuko-y-johannes-schuster",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-01-29"
    ]
   },
   {
@@ -423,17 +402,6 @@
    "fuente": "Teatro Municipal"
   },
   {
-   "titulo": "Louis Tomlinson - How Did We Get Here? Latin America Tour",
-   "tipo": "musica",
-   "genero": "Pop",
-   "lugar": "Santander Arena, Santiago Centro",
-   "url": "https://www.puntoticket.com/louis-tomlinson-live-scl-2027",
-   "fuente": "Puntoticket",
-   "fechas": [
-    "2027-03-31"
-   ]
-  },
-  {
    "titulo": "Luis Fonsi - Mar Infinito - World Tour",
    "tipo": "musica",
    "genero": "Baladas",
@@ -452,7 +420,8 @@
    "fechas": [
     "2027-04-01T18:00",
     "2027-04-04T17:00",
-    "2027-04-07T18:00"
+    "2027-04-07T18:00",
+    "2027-04-10T17:00"
    ],
    "url": "https://municipal.cl/espectaculos/tristan-e-isolda-2027/",
    "fuente": "Teatro Municipal"
@@ -488,6 +457,17 @@
     "2027-04-09T18:00"
    ],
    "url": "https://municipal.cl/espectaculos/experiencia-sub30-ballet-romeo-y-julieta/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Romeo y Julieta | 2026",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-04-10T18:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/romeo-y-julieta-2026/",
    "fuente": "Teatro Municipal"
   }
  ]
