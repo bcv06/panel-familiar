@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:45:33+00:00",
+ "actualizado": "2027-01-01T17:59:14+00:00",
  "eventos": [
   {
    "titulo": "La Floripondio + Hesse Kassel",
@@ -100,6 +100,17 @@
    ],
    "url": "https://municipal.cl/espectaculos/la-novicia-rebelde-2027/",
    "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Noche de Cumbión - Con Chico Trujillo",
+   "tipo": "musica",
+   "genero": "Cumbia",
+   "lugar": "Teatro Caupolicán, Santiago Centro",
+   "url": "https://www.puntoticket.com/evento/noche-de-cumbion-teatro-caupolican-ene-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-01-15"
+   ]
   },
   {
    "titulo": "Las Cosas Extraordinarias - Festival Solo Zoco",
@@ -402,6 +413,17 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Louis Tomlinson - How Did We Get Here? Latin America Tour",
+   "tipo": "musica",
+   "genero": "Pop",
+   "lugar": "Santander Arena, Santiago Centro",
+   "url": "https://www.puntoticket.com/louis-tomlinson-live-scl-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-03-31"
+   ]
+  },
+  {
    "titulo": "Luis Fonsi - Mar Infinito - World Tour",
    "tipo": "musica",
    "genero": "Baladas",
@@ -460,14 +482,37 @@
    "fuente": "Teatro Municipal"
   },
   {
+   "titulo": "Robleis - POV ROB POP WORLD TOUR",
+   "tipo": "musica",
+   "genero": "Música",
+   "lugar": "Teatro Coliseo, Santiago Centro",
+   "url": "https://www.puntoticket.com/robleis-chile-2027",
+   "fuente": "Puntoticket",
+   "fechas": [
+    "2027-04-10"
+   ]
+  },
+  {
    "titulo": "Romeo y Julieta | 2026",
    "tipo": "ballet",
    "genero": "Ballet y danza",
    "lugar": "Teatro Municipal de Santiago",
    "fechas": [
-    "2027-04-10T18:00"
+    "2027-04-10T18:00",
+    "2027-04-11T17:00"
    ],
    "url": "https://municipal.cl/espectaculos/romeo-y-julieta-2026/",
+   "fuente": "Teatro Municipal"
+  },
+  {
+   "titulo": "Zorba, el griego",
+   "tipo": "ballet",
+   "genero": "Ballet y danza",
+   "lugar": "Teatro Municipal de Santiago",
+   "fechas": [
+    "2027-04-11T19:00"
+   ],
+   "url": "https://municipal.cl/espectaculos/zorba-el-griego/",
    "fuente": "Teatro Municipal"
   }
  ]
